@@ -1,0 +1,62 @@
+{
+  "attempts": [
+    {
+      "command": [
+        "C:\\Users\\CloudYume\\AppData\\Local\\Temp\\tectonic_bib_test_d099b7669e964b85a1703a3fadfec83f\\tectonic.exe",
+        "-X",
+        "compile",
+        "--outdir",
+        "C:\\Users\\CloudYume\\.codex\\skill-packages\\research-skills-20261101\\validation\\layout\\build",
+        "--outfmt",
+        "pdf",
+        "--print",
+        "--untrusted",
+        "main.tex"
+      ],
+      "compiler": "tectonic",
+      "exitCode": 0,
+      "log": "note: \"version 2\" Tectonic command-line interface activated\nnote: Running TeX ...\n(main.tex\nLaTeX2e <2021-11-15> patch level 1\nL3 programming layer <2022-02-24> (article.cls\nDocument Class: article 2021/10/04 v1.4n Standard LaTeX document class\n(size11.cloFontconfig error: Cannot load default config file: No such file: (null)\n)) (geometry.sty (keyval.sty) (ifvtex.sty (iftex.sty))) (fontenc.sty\n(t1lmr.fd)) (mathptmx.sty) (microtype.sty (etoolbox.sty) (microtype-xetex.def)\n(microtype.cfg)) (booktabs.sty) (tabularx.sty (array.sty)) (hyperref.sty\n(ltxcmds.sty) (pdftexcmds.sty (infwarerr.sty)) (kvsetkeys.sty)\n(kvdefinekeys.sty) (pdfescape.sty) (hycolor.sty) (letltxmacro.sty) (auxhook.sty\n) (kvoptions.sty) (pd1enc.def) (intcalc.sty) (etexcmds.sty) (puenc.def)\n(url.sty) (bitset.sty (bigintcalc.sty)) (atbegshi-ltx.sty)) (hxetex.def\n(stringenc.sty) (rerunfilecheck.sty (atveryend-ltx.sty) (uniquecounter.sty)))\n(t1ptm.fd) (l3backend-xetex.def)\nNo file main.aux.\n(ts1cmr.fd)\n*geometry* driver: auto-detecting\n*geometry* detected driver: xetex\n(mt-ptm.cfg) (nameref.sty (refcount.sty) (gettitlestring.sty))\n\nPackage hyperref Warning: Rerun to get /PageLabels entry.\n\n\nLaTeX Warning: Citation `arxiv221003629' on page 1 undefined on input line 47.\n\n\nLaTeX Warning: Citation `arxiv230204761' on page 1 undefined on input line 47.\n\n\nLaTeX Warning: Citation `jin2025searchr1' on page 1 undefined on input line 48.\n\n\n\nLaTeX Warning: Citation `arxiv250411536' on page 1 undefined on input line 49.\n\n\nLaTeX Warning: Citation `arxiv241001679' on page 1 undefined on input line 50.\n\n\nLaTeX Warning: Reference `tab:related' on page 1 undefined on input line 52.\n\n(ot1ztmcm.fd) (omlztmcm.fd) (omsztmcm.fd) (omxztmcm.fd) (ot1ptm.fd) [1]\n\nLaTeX Warning: Citation `arxiv221003629' on page 2 undefined on input line 124.\n\n\n\nLaTeX Warning: Citation `arxiv230204761' on page 2 undefined on input line 124.\n\n\n\nLaTeX Warning: Citation `jin2025searchr1' on page 2 undefined on input line 124\n.\n\n\nLaTeX Warning: Citation `arxiv250411536' on page 2 undefined on input line 124.\n\n\n\nLaTeX Warning: Citation `arxiv241001679' on page 2 undefined on input line 124.\n\n\n[2] (main.aux)\n\nLaTeX Warning: There were undefined references.\n\n\nLaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.\n\n\nPackage rerunfilecheck Warning: File `main.out' has changed.\n(rerunfilecheck)                Rerun to get outlines right\n(rerunfilecheck)                or use package `bookmark'.\n\n )\nOutput written on main.xdv (2 pages, 9308 bytes).\nTranscript written on main.log.\nnote: Rerunning TeX because \"main.aux\" changed ...\n(main.tex\nLaTeX2e <2021-11-15> patch level 1\nL3 programming layer <2022-02-24> (article.cls\nDocument Class: article 2021/10/04 v1.4n Standard LaTeX document class\n(size11.clo)) (geometry.sty (keyval.sty) (ifvtex.sty (iftex.sty))) (fontenc.sty\n(t1lmr.fd)) (mathptmx.sty) (microtype.sty (etoolbox.sty) (microtype-xetex.def)\n(microtype.cfg)) (booktabs.sty) (tabularx.sty (array.sty)) (hyperref.sty\n(ltxcmds.sty) (pdftexcmds.sty (infwarerr.sty)) (kvsetkeys.sty)\n(kvdefinekeys.sty) (pdfescape.sty) (hycolor.sty) (letltxmacro.sty) (auxhook.sty\n) (kvoptions.sty) (pd1enc.def) (intcalc.sty) (etexcmds.sty) (puenc.def)\n(url.sty) (bitset.sty (bigintcalc.sty)) (atbegshi-ltx.sty)) (hxetex.def\n(stringenc.sty) (rerunfilecheck.sty (atveryend-ltx.sty) (uniquecounter.sty)))\n(t1ptm.fd) (l3backend-xetex.def) (main.aux) (ts1cmr.fd)\n*geometry* driver: auto-detecting\n*geometry* detected driver: xetex\n(mt-ptm.cfg) (nameref.sty (refcount.sty) (gettitlestring.sty)) (main.out)\n(main.out) (ot1ztmcm.fd) (omlztmcm.fd) (omsztmcm.fd) (omxztmcm.fd) (ot1ptm.fd)\n[1] [2] (main.aux) )\nOutput written on main.xdv (2 pages, 10488 bytes).\nTranscript written on main.log.\nnote: Running xdvipdfmx ...\n[1][2]26857 bytes written\nnote: Writing `C:\\Users\\CloudYume\\.codex\\skill-packages\\research-skills-20261101\\validation\\layout\\build\\main.pdf` (26.2275390625 KiB)\nnote: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)\n",
+      "pdfExists": true,
+      "pdfPath": "C:\\Users\\CloudYume\\.codex\\skill-packages\\research-skills-20261101\\validation\\layout\\build\\main.pdf"
+    }
+  ],
+  "command": [
+    "C:\\Users\\CloudYume\\AppData\\Local\\Temp\\tectonic_bib_test_d099b7669e964b85a1703a3fadfec83f\\tectonic.exe",
+    "-X",
+    "compile",
+    "--outdir",
+    "C:\\Users\\CloudYume\\.codex\\skill-packages\\research-skills-20261101\\validation\\layout\\build",
+    "--outfmt",
+    "pdf",
+    "--print",
+    "--untrusted",
+    "main.tex"
+  ],
+  "compiler": "tectonic",
+  "exitCode": 0,
+  "log": "note: \"version 2\" Tectonic command-line interface activated\nnote: Running TeX ...\n(main.tex\nLaTeX2e <2021-11-15> patch level 1\nL3 programming layer <2022-02-24> (article.cls\nDocument Class: article 2021/10/04 v1.4n Standard LaTeX document class\n(size11.cloFontconfig error: Cannot load default config file: No such file: (null)\n)) (geometry.sty (keyval.sty) (ifvtex.sty (iftex.sty))) (fontenc.sty\n(t1lmr.fd)) (mathptmx.sty) (microtype.sty (etoolbox.sty) (microtype-xetex.def)\n(microtype.cfg)) (booktabs.sty) (tabularx.sty (array.sty)) (hyperref.sty\n(ltxcmds.sty) (pdftexcmds.sty (infwarerr.sty)) (kvsetkeys.sty)\n(kvdefinekeys.sty) (pdfescape.sty) (hycolor.sty) (letltxmacro.sty) (auxhook.sty\n) (kvoptions.sty) (pd1enc.def) (intcalc.sty) (etexcmds.sty) (puenc.def)\n(url.sty) (bitset.sty (bigintcalc.sty)) (atbegshi-ltx.sty)) (hxetex.def\n(stringenc.sty) (rerunfilecheck.sty (atveryend-ltx.sty) (uniquecounter.sty)))\n(t1ptm.fd) (l3backend-xetex.def)\nNo file main.aux.\n(ts1cmr.fd)\n*geometry* driver: auto-detecting\n*geometry* detected driver: xetex\n(mt-ptm.cfg) (nameref.sty (refcount.sty) (gettitlestring.sty))\n\nPackage hyperref Warning: Rerun to get /PageLabels entry.\n\n\nLaTeX Warning: Citation `arxiv221003629' on page 1 undefined on input line 47.\n\n\nLaTeX Warning: Citation `arxiv230204761' on page 1 undefined on input line 47.\n\n\nLaTeX Warning: Citation `jin2025searchr1' on page 1 undefined on input line 48.\n\n\n\nLaTeX Warning: Citation `arxiv250411536' on page 1 undefined on input line 49.\n\n\nLaTeX Warning: Citation `arxiv241001679' on page 1 undefined on input line 50.\n\n\nLaTeX Warning: Reference `tab:related' on page 1 undefined on input line 52.\n\n(ot1ztmcm.fd) (omlztmcm.fd) (omsztmcm.fd) (omxztmcm.fd) (ot1ptm.fd) [1]\n\nLaTeX Warning: Citation `arxiv221003629' on page 2 undefined on input line 124.\n\n\n\nLaTeX Warning: Citation `arxiv230204761' on page 2 undefined on input line 124.\n\n\n\nLaTeX Warning: Citation `jin2025searchr1' on page 2 undefined on input line 124\n.\n\n\nLaTeX Warning: Citation `arxiv250411536' on page 2 undefined on input line 124.\n\n\n\nLaTeX Warning: Citation `arxiv241001679' on page 2 undefined on input line 124.\n\n\n[2] (main.aux)\n\nLaTeX Warning: There were undefined references.\n\n\nLaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.\n\n\nPackage rerunfilecheck Warning: File `main.out' has changed.\n(rerunfilecheck)                Rerun to get outlines right\n(rerunfilecheck)                or use package `bookmark'.\n\n )\nOutput written on main.xdv (2 pages, 9308 bytes).\nTranscript written on main.log.\nnote: Rerunning TeX because \"main.aux\" changed ...\n(main.tex\nLaTeX2e <2021-11-15> patch level 1\nL3 programming layer <2022-02-24> (article.cls\nDocument Class: article 2021/10/04 v1.4n Standard LaTeX document class\n(size11.clo)) (geometry.sty (keyval.sty) (ifvtex.sty (iftex.sty))) (fontenc.sty\n(t1lmr.fd)) (mathptmx.sty) (microtype.sty (etoolbox.sty) (microtype-xetex.def)\n(microtype.cfg)) (booktabs.sty) (tabularx.sty (array.sty)) (hyperref.sty\n(ltxcmds.sty) (pdftexcmds.sty (infwarerr.sty)) (kvsetkeys.sty)\n(kvdefinekeys.sty) (pdfescape.sty) (hycolor.sty) (letltxmacro.sty) (auxhook.sty\n) (kvoptions.sty) (pd1enc.def) (intcalc.sty) (etexcmds.sty) (puenc.def)\n(url.sty) (bitset.sty (bigintcalc.sty)) (atbegshi-ltx.sty)) (hxetex.def\n(stringenc.sty) (rerunfilecheck.sty (atveryend-ltx.sty) (uniquecounter.sty)))\n(t1ptm.fd) (l3backend-xetex.def) (main.aux) (ts1cmr.fd)\n*geometry* driver: auto-detecting\n*geometry* detected driver: xetex\n(mt-ptm.cfg) (nameref.sty (refcount.sty) (gettitlestring.sty)) (main.out)\n(main.out) (ot1ztmcm.fd) (omlztmcm.fd) (omsztmcm.fd) (omxztmcm.fd) (ot1ptm.fd)\n[1] [2] (main.aux) )\nOutput written on main.xdv (2 pages, 10488 bytes).\nTranscript written on main.log.\nnote: Running xdvipdfmx ...\n[1][2]26857 bytes written\nnote: Writing `C:\\Users\\CloudYume\\.codex\\skill-packages\\research-skills-20261101\\validation\\layout\\build\\main.pdf` (26.2275390625 KiB)\nnote: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)\n",
+  "pdfExists": true,
+  "pdfPath": "C:\\Users\\CloudYume\\.codex\\skill-packages\\research-skills-20261101\\validation\\layout\\build\\main.pdf",
+  "rootFile": "C:\\Users\\CloudYume\\.codex\\skill-packages\\research-skills-20261101\\validation\\layout\\main.tex",
+  "tectonic": {
+    "checked": [
+      {
+        "path": "C:\\Users\\CloudYume\\AppData\\Local\\Temp\\tectonic_bib_test_d099b7669e964b85a1703a3fadfec83f\\tectonic.exe",
+        "source": "app"
+      }
+    ],
+    "path": "C:\\Users\\CloudYume\\AppData\\Local\\Temp\\tectonic_bib_test_d099b7669e964b85a1703a3fadfec83f\\tectonic.exe",
+    "reason": "Tectonic executable is available.",
+    "source": "app",
+    "status": "available",
+    "version": "Tectonic 0.17.0"
+  },
+  "tectonicSuitability": {
+    "reasons": [],
+    "scannedFiles": [
+      "C:\\Users\\CloudYume\\.codex\\skill-packages\\research-skills-20261101\\validation\\layout\\main.tex"
+    ],
+    "suitable": true
+  },
+  "texliveDetection": null
+}

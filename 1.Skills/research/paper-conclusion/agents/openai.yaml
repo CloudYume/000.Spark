@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文结论与后续方向"
+  short_description: "凝练研究成果与主要发现，交付直接准确并含具体后续方向的结论成稿"
+  default_prompt: "使用 $paper-conclusion，基于现稿方法与证据撰写Conclusion，并检查结论是否兑现引言贡献。"

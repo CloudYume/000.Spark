@@ -1,0 +1,4 @@
+interface:
+  display_name: "实验章节写作"
+  short_description: "把实验协议与可追溯结果写成设置和分析正文，使每项发现回答研究问题"
+  default_prompt: "使用 $paper-experiments-writing，依据实验设置、表图和结果撰写Experiments章节，明确比较条件、主要发现与证据边界。"

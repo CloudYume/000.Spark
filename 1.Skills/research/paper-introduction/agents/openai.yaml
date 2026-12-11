@@ -1,0 +1,4 @@
+interface:
+  display_name: "Introduction写作"
+  short_description: "由背景收束到具体问题与贡献，写出由方法和实验兑现的完整引言"
+  default_prompt: "使用 $paper-introduction，基于当前研究材料撰写引言，让问题逐层收束，并以具体方法和结果支撑贡献。"

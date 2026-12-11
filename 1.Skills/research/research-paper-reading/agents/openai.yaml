@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文精读与课程整理"
+  short_description: "贯通指定论文的问题、方法、公式、图表与实验，产出独立详解或课程笔记"
+  default_prompt: "使用 $research-paper-reading，精读我指定的材料，逐篇形成独立详解，贯通方法、公式、图表及实验并保留来源位置。"

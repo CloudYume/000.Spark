@@ -1,0 +1,134 @@
+{
+  "date": "2026-11-01",
+  "status": "passed",
+  "scope": "Repository packaging, installation and selected computation/plotting checks; does not replace the historical scientific task trials.",
+  "structure": {
+    "research_skills": 35,
+    "project_contexts": 1,
+    "official_validator_passed": 36,
+    "relative_markdown_links": "All skill, documentation and curated evidence Markdown checked.",
+    "machine_paths": "No machine-specific absolute paths in the 35 generic entrypoints; original source locators retained in historical references."
+  },
+  "installer": {
+    "scope": "Isolated installer behavior; no model training or scientific validation.",
+    "checks": {
+      "dry_run_creates_nothing": true,
+      "first_install_35": true,
+      "repeat_is_unchanged": true,
+      "changed_skill_backed_up_and_restored": true,
+      "local_extras_and_unrelated_skills_preserved": true,
+      "optional_context_36": true,
+      "source_nested_target_rejected": true,
+      "linked_target_rejected": {
+        "status": "passed",
+        "type": "junction"
+      },
+      "linked_skill_rejected": {
+        "status": "passed",
+        "type": "junction"
+      }
+    }
+  },
+  "installed_library_sync": {
+    "selected": 36,
+    "actions": {
+      "update": 36
+    },
+    "backup_for_modified_context": true
+  },
+  "portable_computations": {
+    "synthetic_runs": 30,
+    "method_domain_groups": 6,
+    "abstract_trial_words": 209,
+    "multiple_peak_counterexample_indices": [
+      1,
+      3
+    ],
+    "training_performed": false,
+    "powershell_forward_check": "passed"
+  },
+  "plot_rebuild": {
+    "outputs": [
+      "agentic-results.pdf",
+      "agentic-results.png",
+      "agentic-results.svg",
+      "synthetic-results.pdf",
+      "synthetic-results.png",
+      "synthetic-results.svg"
+    ],
+    "matplotlib": "3.11.2",
+    "source_inputs": [
+      {
+        "path": "validation/delivery/agentic-results.csv",
+        "sha256": "575075101451a46cc06154b92cb5b9f8190aa5ae480bbe6f1e3b84c98f5f4697"
+      },
+      {
+        "path": "fixtures/runs.csv",
+        "sha256": "e4dca8675d3afd14e7d01eaa119185ce74da4ca083a5e894a1995c05453e6813"
+      }
+    ],
+    "visual_check": "Both regenerated PNGs inspected; labels, units, legends and evidence captions are readable.",
+    "dependency": "Matplotlib supplied by an existing local task environment for this check; not bundled in the library."
+  },
+  "preserved_final_artifact_sha256": {
+    "delivery/agentic-framework-v3.pptx": "9d059b473281fe192953b98b529dae6ce40e46c7ce27e22289914869e1a3b1b9",
+    "delivery/agentic-framework.png": "3433523e27b2408c27fbd5995304cff63b9cdbfa19b21e15f0e1ed77bec1073f",
+    "delivery/agentic-results.csv": "575075101451a46cc06154b92cb5b9f8190aa5ae480bbe6f1e3b84c98f5f4697",
+    "delivery/agentic-results.pdf": "942daadbe925e5887a0d6b27d7bd1bbc0509768e70148c4751c4e592569827f7",
+    "delivery/agentic-results.svg": "e020f98b2950bfda39a64e927fa7f597df320946b903269e482156d3d590eceb",
+    "delivery/synthetic-results.pdf": "be811a9d87c339140afdd65408ccb3fefd2a43a26266a515bb64df99848d4c53",
+    "layout/main.tex": "89ccf23ac2a1555323e8cd753b45dbf2decc8f48ee13306c7ec3436516f69653",
+    "layout/output/main.pdf": "dbbd9ab05fde11fb8e5848df10e232bded07f5d28234f3509088f249b838eed4"
+  },
+  "editable_diagram_native_objects": {
+    "sp": 18,
+    "cxnSp": 11,
+    "pic": 0
+  },
+  "checks_for_credential_material": {
+    "known_github_token_and_private_key_patterns": "No matches in selected text file formats; not an exhaustive secret audit."
+  },
+  "entrypoint_sha256": {
+    "research-question-discovery": "0d1dedd0eb90943bc755bdd160dcfe5f0d12d0940a599cb45e649ace54f2252f",
+    "research-novelty-positioning": "842310213d271a03752f48074d085dcdc5c80766f4067567948785de08e2089d",
+    "research-hypothesis-formulation": "bc63945af0866ef470950818635d3463c1b55e3085b72bd128091c6afec46699",
+    "research-method-analysis": "b05ea7f8427bf947c4a3f4b739f9296802df51274f97fb4b78829cf2c09e4062",
+    "research-method-design": "aef9939d644ea8a46ebbcffe5dc512b3a03ad975bbf7636597ca43187459ca75",
+    "research-math-audit": "dfbef10871a1dcb8518b03704385306a98226e46f04057c9329d12718c628178",
+    "research-training-inference-design": "757d498f91372a4e3e93b9494d05ad7a89fbde67e9b84e1b2bcbfa1845eb1d95",
+    "research-method-writing": "b77f4372c502a532a5ebc825a8f45f453b68ec276d3c9f530a412ee32bb2381a",
+    "research-measurement-design": "4c1c8a471c02b364585800e2517c765970708d164fc5d043c8c8ca35c49a1465",
+    "research-experiment-design": "3c60131cb519918d9baf28a58b222ba995cb456d3683095970aa316a55bd2ec4",
+    "research-baseline-fairness": "b58a9ab9e6c0672f6421cd200ecd6e4b1214ab8b2ad73256fcbf87862c23d9a4",
+    "research-ablation-diagnostics": "b9643771469c4d02640da02612289b167010f1be4971867b68f04d03e6a2799d",
+    "research-generalization-robustness": "ed548761406dd233257835e1c37f3befd5b673531fadfa4236ea2b6c02ad12fc",
+    "research-failure-analysis": "a4cc395d5840d9c8db307e2b73a11a66fdca7cb1b673fa68780e66703923634c",
+    "research-statistical-analysis": "042acde3615e148b5e6ebc63ce9de7e91105868c731b6a714a3a65c84a42ba49",
+    "research-results-audit": "ae51dbabe911fb17c46c9c66d9e3212aa38cc151ffbab7aec39946b08a5d847e",
+    "paper-storyline": "91045c08d1ec4f9269e08f8aa4d145a25442e9ee8c780452fd927dfe2c05b820",
+    "paper-abstract": "cf4e0aa4f87ded523c60c0f428769a00894156332c938c81d2a5c6a85d465b0d",
+    "paper-introduction": "633a98af047580e19e9f76502a421df53728e1f74e55d449298f2cf0ecd69296",
+    "paper-related-work": "2642924b663846a63fe42c9236c115259abeb69aeff9bb6de5e2c94f44f6a15e",
+    "paper-experiments-writing": "261ef1121d9c41e57ae7a32b70ebc57555f7afd39ede1c3e5c68fa4856c2b28e",
+    "paper-discussion": "ee260a3a17cefac0b9aa73d61802d1cca45bd66caa2423ed96a5539e9bd37dbe",
+    "paper-conclusion": "ee8efeeec0a9d545993b7b782006b3e9d366a725a536de9f01fc90ae3343ee05",
+    "paper-language-revision": "416125e787d0c5c61d1a2f3d636f9e4c0481792a8a976490fd8f24dda4fbbfec",
+    "research-literature-mapping": "157a5ade9a023d9206b036a7a28906b911ba27ae2e412daa774c29fac2ac927f",
+    "research-paper-reading": "98a2f71b66bb2be9b2698cea765fd9fa34ab12af74555c436f1618adcb138e46",
+    "research-citation-audit": "d17b1f91dd5ed52d45878ad77db8cdc3271ad2424326effce402b7a60ab82c9b",
+    "research-framework-design": "cbc402ade2ec87f2d532e1b8ce7f8365bbd7a1fd2320f34030377a207655e18b",
+    "research-editable-figure": "d05981304b65cb38efdd0f1e4e69dfa10f81d431a8a86f8d073caf76bcf7cde2",
+    "research-result-visualization": "cd092ac49dcddb7fe7af8a6db85a5aeae7164b6cab18ec822973ae8386116aa4",
+    "paper-adversarial-review": "89ba21cf634118804d01459625f174f0e53c27684ee2a4d7be7e1ef3254e1204",
+    "paper-feedback-revision": "a96c7506579cb5a30cdfa1715c5fd6dae53197a6de11b3e0f57a64ca6226e1e8",
+    "paper-cover-letter": "8834ed40a2d1592c774264bd55ca1f49323d8e7895dd9d5de6e92df7c108f129",
+    "paper-submission-consistency": "a2feb4cf88725e951c68529be3b9cbc2104fadb7e8e303ebdd616930ef6dbbfa",
+    "paper-production-layout": "ee8aec70f8dea777c00aa157b7afb79757688fbf68cca4422fce8c9246311855"
+  },
+  "limits": [
+    "No new model training or complete experiment reproduction.",
+    "No exhaustive current literature retrieval or raw-log audit.",
+    "Original editable diagram and letter toolchain checks are historical; final artifact bytes preserved.",
+    "Windows linked-path behavior checked with junctions; symlink creation is unavailable without additional privileges in this environment."
+  ]
+}

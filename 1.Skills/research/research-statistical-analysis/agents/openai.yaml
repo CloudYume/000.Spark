@@ -1,0 +1,4 @@
+interface:
+  display_name: "统计分析与不确定性"
+  short_description: "按题目、种子与重复运行的层级处理配对差、效应量、区间及多重比较"
+  default_prompt: "使用 $research-statistical-analysis 审查我的数据层级并完成可复查的统计分析或预注册方案。"

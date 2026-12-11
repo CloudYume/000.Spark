@@ -1,0 +1,49 @@
+{
+  "created": "2026-11-01",
+  "matplotlib": "3.11.2",
+  "real_source": "D:\\Code\\Agentic AI\\manuscript\\source\\manuscript\\tables\\tab-main-comparison.tex",
+  "source_sha256": "02515f6ee41092d79db027ce5e944b38e54100a9504f6a8044d464d41b238935",
+  "real_values": {
+    "GRPO": [
+      46.53,
+      37.76,
+      78.62,
+      87.89,
+      93.89,
+      74.92,
+      71.76,
+      83.58,
+      52.79,
+      14.87,
+      2.61
+    ],
+    "Recorded": [
+      45.13,
+      42.08,
+      23.53,
+      85.71,
+      93.43,
+      86.67,
+      21.47,
+      81.51,
+      86.1,
+      9.94,
+      2.4
+    ],
+    "Proxy": [
+      43.95,
+      40.25,
+      29.26,
+      83.89,
+      93.05,
+      84.67,
+      26.7,
+      79.76,
+      82.01,
+      11.16,
+      2.37
+    ]
+  },
+  "uncertainty": "No CI computed for real table; synthetic points display seed spread only",
+  "synthetic_source": "fixtures/runs.csv"
+}

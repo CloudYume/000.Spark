@@ -1,0 +1,75 @@
+{
+  "abstract_word_count_whitespace": 209,
+  "word_count_convention": "Whitespace-delimited words; hyphenated compounds count as one",
+  "row_count": 30,
+  "bib_minimum_edit_check": "Original key retained; year=2017",
+  "test_example_independence": "Same fixed 1000 examples reused across five training seeds per domain; sums are repeated evaluations, not 5000 unique examples",
+  "aggregates": [
+    {
+      "domain": "in_domain",
+      "method": "linear_matched",
+      "seeds": 5,
+      "accepted_per_run": "700",
+      "n_per_run": "1000",
+      "sum_errors": 134.0,
+      "sum_accepted_repeated_tests": 3500.0,
+      "selective_error_percent": 3.82857143,
+      "observed_coverage_percent": 70.0
+    },
+    {
+      "domain": "in_domain",
+      "method": "max_softmax",
+      "seeds": 5,
+      "accepted_per_run": "700",
+      "n_per_run": "1000",
+      "sum_errors": 172.0,
+      "sum_accepted_repeated_tests": 3500.0,
+      "selective_error_percent": 4.91428571,
+      "observed_coverage_percent": 70.0
+    },
+    {
+      "domain": "in_domain",
+      "method": "mlp_extra_labels",
+      "seeds": 5,
+      "accepted_per_run": "700",
+      "n_per_run": "1000",
+      "sum_errors": 109.0,
+      "sum_accepted_repeated_tests": 3500.0,
+      "selective_error_percent": 3.11428571,
+      "observed_coverage_percent": 70.0
+    },
+    {
+      "domain": "shift_domain",
+      "method": "linear_matched",
+      "seeds": 5,
+      "accepted_per_run": "700",
+      "n_per_run": "1000",
+      "sum_errors": 249.0,
+      "sum_accepted_repeated_tests": 3500.0,
+      "selective_error_percent": 7.11428571,
+      "observed_coverage_percent": 70.0
+    },
+    {
+      "domain": "shift_domain",
+      "method": "max_softmax",
+      "seeds": 5,
+      "accepted_per_run": "700",
+      "n_per_run": "1000",
+      "sum_errors": 244.0,
+      "sum_accepted_repeated_tests": 3500.0,
+      "selective_error_percent": 6.97142857,
+      "observed_coverage_percent": 70.0
+    },
+    {
+      "domain": "shift_domain",
+      "method": "mlp_extra_labels",
+      "seeds": 5,
+      "accepted_per_run": "700",
+      "n_per_run": "1000",
+      "sum_errors": 259.0,
+      "sum_accepted_repeated_tests": 3500.0,
+      "selective_error_percent": 7.4,
+      "observed_coverage_percent": 70.0
+    }
+  ]
+}

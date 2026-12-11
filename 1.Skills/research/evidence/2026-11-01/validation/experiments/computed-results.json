@@ -1,0 +1,270 @@
+{
+  "status": "synthetic log reaggregation; no model training or case-level predictions",
+  "python_version": "3.12.10",
+  "inputs_sha256": {
+    "runs.csv": "e4dca8675d3afd14e7d01eaa119185ce74da4ca083a5e894a1995c05453e6813",
+    "heatmap_counts.csv": "97bd1b743a9ec9b08d663c83ec639cbbff403bad46d4ad28bbe562bf86fdfca6",
+    "controlled-study.md": "f08fadbc9e40905c119c2488cea69cecf222f6f985ac1cfd8fdc1570d004cc75"
+  },
+  "summary": [
+    {
+      "domain": "in_domain",
+      "method": "linear_matched",
+      "seeds": 5,
+      "n_total_per_seed": 1000,
+      "accepted_per_seed": 700,
+      "errors_per_seed": [
+        27,
+        26,
+        28,
+        27,
+        26
+      ],
+      "mean_error_count": 26.8,
+      "risk_pct": 3.8285714285714287,
+      "risk_seed_sd_pp": 0.1195228609334393,
+      "risk_seed_t95_lower_pct": 3.6801641951880617,
+      "risk_seed_t95_upper_pct": 3.9769786619547958,
+      "coverage_pct": 70.0
+    },
+    {
+      "domain": "in_domain",
+      "method": "max_softmax",
+      "seeds": 5,
+      "n_total_per_seed": 1000,
+      "accepted_per_seed": 700,
+      "errors_per_seed": [
+        35,
+        34,
+        33,
+        36,
+        34
+      ],
+      "mean_error_count": 34.4,
+      "risk_pct": 4.914285714285715,
+      "risk_seed_sd_pp": 0.1628822035855913,
+      "risk_seed_t95_lower_pct": 4.712040746145389,
+      "risk_seed_t95_upper_pct": 5.11653068242604,
+      "coverage_pct": 70.0
+    },
+    {
+      "domain": "in_domain",
+      "method": "mlp_extra_labels",
+      "seeds": 5,
+      "n_total_per_seed": 1000,
+      "accepted_per_seed": 700,
+      "errors_per_seed": [
+        22,
+        21,
+        23,
+        22,
+        21
+      ],
+      "mean_error_count": 21.8,
+      "risk_pct": 3.1142857142857143,
+      "risk_seed_sd_pp": 0.1195228609334393,
+      "risk_seed_t95_lower_pct": 2.9658784809023473,
+      "risk_seed_t95_upper_pct": 3.2626929476690814,
+      "coverage_pct": 70.0
+    },
+    {
+      "domain": "shift_domain",
+      "method": "linear_matched",
+      "seeds": 5,
+      "n_total_per_seed": 1000,
+      "accepted_per_seed": 700,
+      "errors_per_seed": [
+        50,
+        49,
+        51,
+        50,
+        49
+      ],
+      "mean_error_count": 49.8,
+      "risk_pct": 7.114285714285715,
+      "risk_seed_sd_pp": 0.11952286093343936,
+      "risk_seed_t95_lower_pct": 6.965878480902347,
+      "risk_seed_t95_upper_pct": 7.262692947669082,
+      "coverage_pct": 70.0
+    },
+    {
+      "domain": "shift_domain",
+      "method": "max_softmax",
+      "seeds": 5,
+      "n_total_per_seed": 1000,
+      "accepted_per_seed": 700,
+      "errors_per_seed": [
+        49,
+        48,
+        50,
+        49,
+        48
+      ],
+      "mean_error_count": 48.8,
+      "risk_pct": 6.9714285714285715,
+      "risk_seed_sd_pp": 0.11952286093343968,
+      "risk_seed_t95_lower_pct": 6.823021338045204,
+      "risk_seed_t95_upper_pct": 7.119835804811939,
+      "coverage_pct": 70.0
+    },
+    {
+      "domain": "shift_domain",
+      "method": "mlp_extra_labels",
+      "seeds": 5,
+      "n_total_per_seed": 1000,
+      "accepted_per_seed": 700,
+      "errors_per_seed": [
+        52,
+        51,
+        53,
+        52,
+        51
+      ],
+      "mean_error_count": 51.8,
+      "risk_pct": 7.4,
+      "risk_seed_sd_pp": 0.11952286093343936,
+      "risk_seed_t95_lower_pct": 7.251592766616633,
+      "risk_seed_t95_upper_pct": 7.548407233383368,
+      "coverage_pct": 70.0
+    }
+  ],
+  "comparisons": [
+    {
+      "domain": "in_domain",
+      "a": "linear_matched",
+      "b": "max_softmax",
+      "difference_pp": -1.0857142857142856,
+      "seed_paired_differences_pp": [
+        -1.1428571428571428,
+        -1.1428571428571423,
+        -0.7142857142857144,
+        -1.285714285714286,
+        -1.1428571428571423
+      ],
+      "seed_t95_lower_pp": -1.3547252411926345,
+      "seed_t95_upper_pp": -0.8167033302359369,
+      "seed_t95_status": "exploratory normality assumption",
+      "exact_signflip_p": 0.0625,
+      "p_holm": 0.375
+    },
+    {
+      "domain": "in_domain",
+      "a": "mlp_extra_labels",
+      "b": "max_softmax",
+      "difference_pp": -1.8,
+      "seed_paired_differences_pp": [
+        -1.8571428571428572,
+        -1.8571428571428568,
+        -1.4285714285714288,
+        -2.0000000000000004,
+        -1.8571428571428568
+      ],
+      "seed_t95_lower_pp": -2.069010955478349,
+      "seed_t95_upper_pp": -1.5309890445216512,
+      "seed_t95_status": "exploratory normality assumption",
+      "exact_signflip_p": 0.0625,
+      "p_holm": 0.375
+    },
+    {
+      "domain": "in_domain",
+      "a": "mlp_extra_labels",
+      "b": "linear_matched",
+      "difference_pp": -0.7142857142857144,
+      "seed_paired_differences_pp": [
+        -0.7142857142857144,
+        -0.7142857142857144,
+        -0.7142857142857144,
+        -0.7142857142857144,
+        -0.7142857142857144
+      ],
+      "seed_t95_lower_pp": null,
+      "seed_t95_upper_pp": null,
+      "seed_t95_status": "not reported: identical rounded seed effects do not establish zero uncertainty",
+      "exact_signflip_p": 0.0625,
+      "p_holm": 0.375
+    },
+    {
+      "domain": "shift_domain",
+      "a": "linear_matched",
+      "b": "max_softmax",
+      "difference_pp": 0.14285714285714307,
+      "seed_paired_differences_pp": [
+        0.14285714285714324,
+        0.14285714285714324,
+        0.14285714285714235,
+        0.14285714285714324,
+        0.14285714285714324
+      ],
+      "seed_t95_lower_pp": null,
+      "seed_t95_upper_pp": null,
+      "seed_t95_status": "not reported: identical rounded seed effects do not establish zero uncertainty",
+      "exact_signflip_p": 0.0625,
+      "p_holm": 0.375
+    },
+    {
+      "domain": "shift_domain",
+      "a": "mlp_extra_labels",
+      "b": "max_softmax",
+      "difference_pp": 0.42857142857142866,
+      "seed_paired_differences_pp": [
+        0.4285714285714288,
+        0.4285714285714288,
+        0.42857142857142794,
+        0.4285714285714288,
+        0.4285714285714288
+      ],
+      "seed_t95_lower_pp": null,
+      "seed_t95_upper_pp": null,
+      "seed_t95_status": "not reported: identical rounded seed effects do not establish zero uncertainty",
+      "exact_signflip_p": 0.0625,
+      "p_holm": 0.375
+    },
+    {
+      "domain": "shift_domain",
+      "a": "mlp_extra_labels",
+      "b": "linear_matched",
+      "difference_pp": 0.2857142857142856,
+      "seed_paired_differences_pp": [
+        0.2857142857142856,
+        0.2857142857142856,
+        0.2857142857142856,
+        0.2857142857142856,
+        0.2857142857142856
+      ],
+      "seed_t95_lower_pp": null,
+      "seed_t95_upper_pp": null,
+      "seed_t95_status": "not reported: identical rounded seed effects do not establish zero uncertainty",
+      "exact_signflip_p": 0.0625,
+      "p_holm": 0.375
+    }
+  ],
+  "heatmap": [
+    {
+      "true_label": "negative",
+      "denominator": 100,
+      "counts": [
+        80,
+        20
+      ],
+      "row_percentages": [
+        80.0,
+        20.0
+      ]
+    },
+    {
+      "true_label": "positive",
+      "denominator": 100,
+      "counts": [
+        30,
+        70
+      ],
+      "row_percentages": [
+        30.0,
+        70.0
+      ]
+    }
+  ],
+  "inference_scope": "seed variability conditional on the fixed test sets; no instance-sampling or acceptance-overlap uncertainty",
+  "interval_assumption": "t intervals use 5 independent paired seed effects and approximate normality; exploratory only",
+  "signflip_assumption": "exact enumeration requires independent exchangeable sign-symmetric paired seed effects under the null; minimum two-sided p at n=5 is 0.0625"
+}

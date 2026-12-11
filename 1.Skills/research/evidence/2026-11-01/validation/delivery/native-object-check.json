@@ -1,0 +1,9 @@
+{
+  "slides": 1,
+  "native_shapes": 18,
+  "native_connectors": 11,
+  "pictures": 0,
+  "text_runs": 32,
+  "target_end_arrows": 11,
+  "scope": "XML native objects + Artifact Tool final import/render; no PowerPoint UI or drag test"
+}

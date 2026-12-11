@@ -1,0 +1,7 @@
+domain,a,b,difference_pp,seed_t95_lower_pp,seed_t95_upper_pp,exact_signflip_p,p_holm
+in_domain,linear_matched,max_softmax,-1.0857142857142856,-1.3547252411926345,-0.8167033302359369,0.0625,0.375
+in_domain,mlp_extra_labels,max_softmax,-1.8,-2.069010955478349,-1.5309890445216512,0.0625,0.375
+in_domain,mlp_extra_labels,linear_matched,-0.7142857142857144,,,0.0625,0.375
+shift_domain,linear_matched,max_softmax,0.14285714285714307,,,0.0625,0.375
+shift_domain,mlp_extra_labels,max_softmax,0.42857142857142866,,,0.0625,0.375
+shift_domain,mlp_extra_labels,linear_matched,0.2857142857142856,,,0.0625,0.375

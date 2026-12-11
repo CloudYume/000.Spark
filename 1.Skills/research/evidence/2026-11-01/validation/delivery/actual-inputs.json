@@ -1,0 +1,22 @@
+{
+  "manuscript\\source\\manuscript\\sections\\methods.tex": {
+    "sha256": "a4492983f6cde5bceca3d2fba848992881b1a4db19ebe45548d6412e7a6762e2",
+    "lines": 162
+  },
+  "manuscript\\source\\manuscript\\sections\\discussion.tex": {
+    "sha256": "d830b9ad8c3c01b5a20d0adef630a59ccadada3c0a0800f82fc160d9dc5e412d",
+    "lines": 16
+  },
+  "manuscript\\source\\manuscript\\main.tex": {
+    "sha256": "02d23e91b9c21f6066c7414010486265e680c12966014f0837d24f1312c87819",
+    "lines": 100
+  },
+  "manuscript\\source\\manuscript\\tables\\tab-main-comparison.tex": {
+    "sha256": "02515f6ee41092d79db027ce5e944b38e54100a9504f6a8044d464d41b238935",
+    "lines": 61
+  },
+  "manuscript\\source\\cover-letter\\main.tex": {
+    "sha256": "995c796600717d6269e5568a32c767e5db69e895266a06d62c6669c63af69d15",
+    "lines": 148
+  }
+}

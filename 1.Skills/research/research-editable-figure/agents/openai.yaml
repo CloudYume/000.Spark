@@ -1,0 +1,4 @@
+interface:
+  display_name: "可编辑科研图制作"
+  short_description: "制作可编辑论文框架图并核对连接、保护页、实际渲染及最终交付文件的一致性"
+  default_prompt: "使用 $research-editable-figure，根据当前材料完成可编辑科研图制作，交付可审阅的实际结果。"

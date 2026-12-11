@@ -1,0 +1,4 @@
+interface:
+  display_name: "Related Work写作"
+  short_description: "按研究单位与假设组织相关工作比较，准确定位本文并写出完整章节"
+  default_prompt: "使用 $paper-related-work，使用已核实文献撰写Related Work，形成递进比较并明确本文的具体位置。"

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Methods组织与写作"
+  short_description: "将已确认设计写成连贯可实现的Methods正文、公式说明与完整算法"
+  default_prompt: "使用 $research-method-writing，把已确认的方法写成Methods正文与算法，保留技术含义并清楚说明执行过程。"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "创新核查与定位"
+  short_description: "核查直接近邻与贡献重合，重构可被证据支持的创新定位和差距表"
+  default_prompt: "使用 $research-novelty-positioning 核查我的研究与直接近邻，给出贡献差距表，并在必要时收窄或重构定位。"
+policy:
+  allow_implicit_invocation: true

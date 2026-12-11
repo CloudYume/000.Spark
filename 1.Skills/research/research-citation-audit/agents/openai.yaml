@@ -1,0 +1,4 @@
+interface:
+  display_name: "引用支持性与书目核验"
+  short_description: "核对论点支持关系、书目信息与发表版本，修复引用并记录实际来源"
+  default_prompt: "使用 $research-citation-audit，审查指定文本与文献库的引用支持性、元数据和版本，给出有来源的修订及未核项目。"

@@ -1,0 +1,234 @@
+[
+  {
+    "skill": "research-question-discovery",
+    "lesson": "把近邻碰撞转成问题去留，而不是补几篇引用",
+    "source_thread": "01a12613-7448-76c2-911c-00665cba18ee",
+    "rollout_lines": [
+      269,
+      460
+    ],
+    "source_role": "assistant",
+    "source_kind": "historical_child_assistant_audit_not_human_confirmation_or_current_reproduction",
+    "history": "第一轮发现SKILL0已有rise-then-fall叙事，CoBRA已有在线边际比较；第二轮又发现MED直接研究训练检查点间的价值漂移及gain/harm分解，旧的“首次讨论动态价值”被进一步挤压。审查留下固定外部干预、成本窗口、重开等候选区别。",
+    "generalized_rule": "问题卡应记录每次新增近邻使哪项价值理由失效。将“这现象首次出现”“同一现象能否被某干预改变”“改变是否有决策收益”作为不同候选问题，再判断剩余差异值不值得投入。",
+    "exception": "历史近邻判断对应当时查阅版本，不构成当前查新裁决；“重开”等只是待验证候选，不保证新颖、有效或值得做。",
+    "reference_file": "research-question-discovery/references/additional-history.md"
+  },
+  {
+    "skill": "research-question-discovery",
+    "lesson": "先问最小验证能消除什么风险，再决定是否大规模投入",
+    "source_thread": "01a12613-a8fb-74d3-be95-821802cd26e1",
+    "rollout_lines": [
+      113
+    ],
+    "source_role": "assistant",
+    "source_kind": "historical_child_assistant_audit_not_human_confirmation_or_current_reproduction",
+    "history": "叙事实验审查估算旧草稿每模型、每实验臂、五种子的探测约216万次生成，还没计其他成本，并要求先pilot。更深的问题是，主分离臂只监督两能力、用RL训练router，尚未检验所声称的端到端Agent RL。",
+    "generalized_rule": "可行性排序不仅看能否支付算力，还看低成本试验是否真能否定中心问题。优先排除“关键变量测不到”“拟议验证检验错了系统”“近邻已回答”等会使整题失效的风险；不能用便宜但无关的试验为大投入背书。",
+    "exception": "216万是历史草稿估算，不是推荐预算或本轮计费结果。停止阈值需依据新研究的效应、测量误差、资源和价值共同制定。",
+    "reference_file": "research-question-discovery/references/additional-history.md"
+  },
+  {
+    "skill": "research-novelty-positioning",
+    "lesson": "按现象、比较状态与决策更新拆开碰撞",
+    "source_thread": "01a12613-7448-76c2-911c-00665cba18ee",
+    "rollout_lines": [
+      269,
+      460
+    ],
+    "source_role": "assistant",
+    "source_kind": "historical_child_assistant_audit_not_human_confirmation_or_current_reproduction",
+    "history": "旧审查并非只有一篇“相似工作”：SKILL0占据helpfulness先升后降，CoBRA同题双分支更新Branch Margin，CounterCredit在固定pre-call state比较立即回答/真实crop/随机crop；第二轮MED又占据检查点间漂移与gain/harm。",
+    "generalized_rule": "同一贡献句可能同时被多篇工作拆解覆盖。差距表至少要能区分研究现象、干预起点/可见信息、比较单位、是否更新决策及验证结果；随后重写贡献句，而非只判“方法名字不同”。",
+    "exception": "这些是历史助手对指定版本的核查结果，本轮未重读近邻全文；新任务须重核原文、更新版本和真实实现，不能直接套该判决。",
+    "reference_file": "research-novelty-positioning/references/additional-history.md"
+  },
+  {
+    "skill": "research-novelty-positioning",
+    "lesson": "设定差异必须改变识别或决策，不能仅换术语",
+    "source_thread": "01a12613-7448-76c2-911c-00665cba18ee",
+    "rollout_lines": [
+      460
+    ],
+    "source_role": "assistant",
+    "source_kind": "historical_child_assistant_audit_not_human_confirmation_or_current_reproduction",
+    "history": "第二轮保留MED的tool-available与forced-call区别，并同时指出它未提出新RL算法、未分析成本窗口或重开；这把“已覆盖什么”和“尚未验证什么”放在同一比较中。",
+    "generalized_rule": "发现协议不同后，说明该不同改变哪一个目标量、选择机制或可检验预测；差异存在本身不等于创新成立，未做某事也不等于该方向必然值得研究。",
+    "exception": "以当前可验证差异定位，不把历史未覆盖项当永久空白；设定差异与新算法贡献可分别成立或不成立。",
+    "reference_file": "research-novelty-positioning/references/additional-history.md"
+  },
+  {
+    "skill": "research-hypothesis-formulation",
+    "lesson": "让预测有机会脱离定义而失败",
+    "source_thread": "01a12613-a8fb-74d3-be95-821802cd26e1",
+    "rollout_lines": [
+      113
+    ],
+    "source_role": "assistant",
+    "source_kind": "historical_child_assistant_audit_not_human_confirmation_or_current_reproduction",
+    "history": "历史审查指出：同源计数导出的交叉点和峰值，不自动构成独立预测证据；建议留出验证子集。",
+    "generalized_rule": "写假设时标明预测是定义恒等、样本内拟合、跨样本预测还是干预结果。若同一批量既构造分解又确定峰，重复画出关系只检验计算一致性。需要检验新预测时，让它面对未用于构造的样本、条件或干预；若研究本就只做描述，收窄主张即可。",
+    "exception": "留出数据不自动消除混杂或证明机制；预测关系、因果结构和算法用途须分开。历史建议未证明已经实际留出并运行。",
+    "reference_file": "research-hypothesis-formulation/references/additional-history.md"
+  },
+  {
+    "skill": "research-hypothesis-formulation",
+    "lesson": "把均值闭合与机制假设分成不同命题",
+    "source_thread": "01a12613-1dfd-7d90-871d-54e09a6e3807",
+    "rollout_lines": [
+      110
+    ],
+    "source_role": "assistant",
+    "source_kind": "historical_child_assistant_audit_not_human_confirmation_or_current_reproduction",
+    "history": "理论审查指出零残差只能支持均值关系，不能证明潜在分支机制或条件独立性；同时建议先估直接a-u，再讨论结构分解。",
+    "generalized_rule": "将“某分解拟合观察均值”“潜变量可识别”“条件独立成立”“干预后预测仍成立”拆成不同假设。为后面几项指定新增可观察限制或干预，否则把它们保留为建模假设。",
+    "exception": "a/u是旧研究记号，不要求新课题使用；低残差可以有描述价值，不能因不识别就把所有拟合判为无用。",
+    "reference_file": "research-hypothesis-formulation/references/additional-history.md"
+  },
+  {
+    "skill": "research-math-audit",
+    "lesson": "吸收乘性因子时检查完整表达式",
+    "source_thread": "01a12613-1dfd-7d90-871d-54e09a6e3807",
+    "rollout_lines": [
+      110
+    ],
+    "source_role": "assistant",
+    "source_kind": "historical_child_assistant_audit_not_human_confirmation_or_current_reproduction",
+    "history": "旧草稿将r写成r-bar乘phi后只处理其中部分项；审查要求g与nu同时变为phi乘g、phi乘nu，而不是只吸收有利支路。",
+    "generalized_rule": "重参数化审查先展开完整等式，再对每个共享因子出现处同时替换；随后重新检查新量的取值范围、导数及单调性。代数等价不保证原假设在新参数上仍成立。",
+    "exception": "这是对当时特定表达式的审查，不应反推所有模型的可靠性均按乘法进入；当前任务必须从当前原式推导，本轮未复现旧反例文件。",
+    "reference_file": "research-math-audit/references/additional-history.md"
+  },
+  {
+    "skill": "research-math-audit",
+    "lesson": "单峰净增益与一个有效窗口是两个结论",
+    "source_thread": "01a12613-1dfd-7d90-871d-54e09a6e3807",
+    "rollout_lines": [
+      110
+    ],
+    "source_role": "assistant",
+    "source_kind": "historical_child_assistant_audit_not_human_confirmation_or_current_reproduction",
+    "history": "历史审查既否定局部nu导数为零就推出全局单峰，也指出单峰增益与递增惩罚可能在峰前反复交叉。",
+    "generalized_rule": "对“只需一个阈值窗口”的结论直接审查超水平集是否连通，而不只审查收益曲线峰数。F和成本C各自单调或有单峰，未必约束F-C的零点数；要找真正充分条件或构造交叉反例。",
+    "exception": "上述构造是反例搜索方法，不是本文已经给出的新定理；充分条件需逐项证明，离散网格未见额外窗口也不能证明连续域不存在。",
+    "reference_file": "research-math-audit/references/additional-history.md"
+  },
+  {
+    "skill": "research-measurement-design",
+    "lesson": "随机分支的耦合会改变“由对变错”率",
+    "source_thread": "01a12613-1dfd-7d90-871d-54e09a6e3807",
+    "rollout_lines": [
+      110
+    ],
+    "source_role": "assistant",
+    "source_kind": "historical_child_assistant_audit_not_human_confirmation_or_current_reproduction",
+    "history": "理论审查指出随机配对的对变错率依赖采样耦合，最终答对也不能自动标记为conversion；建议优先报告可直接估计的a-u。",
+    "generalized_rule": "在测量协议中显式写两分支如何共用题目、随机种子、状态与后续采样。各臂边际正确率的差，与潜在个体转移比例不是同一个目标量；相同边际分布可对应不同配对转移。",
+    "exception": "自拟50%算例是识别示范，不是历史数据。明确配对有价值，但仅有配对设计并不自动得到因果个体必要性；固定状态/分支干预需与研究问题一致。",
+    "reference_file": "research-measurement-design/references/additional-history.md"
+  },
+  {
+    "skill": "research-measurement-design",
+    "lesson": "把筛选后结果还原到它实际覆盖的总体",
+    "source_thread": "01a110d5-2680-7821-87f2-c319cc24b95c",
+    "rollout_lines": [
+      227,
+      485
+    ],
+    "source_role": "assistant",
+    "source_kind": "historical_child_assistant_audit_not_human_confirmation_or_current_reproduction",
+    "history": "CoBRA审查把固定池/特化专家分区与总体比例分开：双错未解决题不应统称路由边缘；标签定义的过度调用率不证明每个被抑制调用都无益。Toolformer的未调用子集与全体比较，也不能给同题边际收益。",
+    "generalized_rule": "记录进入统计的选择规则、标签产生模型与实际目标模型。子集比全体容易、标签上的行为改善、全体任务收益是不同量；要回答边际收益，需要相同单位上的相称比较。",
+    "exception": "上述属于历史助手对指定Toolformer/CoBRA版本的审查，不是本轮重读原PDF。新研究应重查筛选规则和模型版本；不禁止描述选择后总体，只须说清总体。",
+    "reference_file": "research-measurement-design/references/additional-history.md"
+  },
+  {
+    "skill": "research-experiment-design",
+    "lesson": "测量配额和练习配额需要不同实验臂",
+    "source_thread": "01a12613-a8fb-74d3-be95-821802cd26e1",
+    "rollout_lines": [
+      113
+    ],
+    "source_role": "assistant",
+    "source_kind": "historical_child_assistant_audit_not_human_confirmation_or_current_reproduction",
+    "history": "旧叙事实验审查要求分别讨论测量配额、练习配额、即时调用收益和长期学习价值；指出分离臂监督训练两种能力、RL只训练router，不能称已验证端到端Agent RL，并要求最优单次撤除基线。",
+    "generalized_rule": "对每个预算说明它用于估计、训练还是部署。在实验矩阵中分别测试估计更准、路由更好和训练后策略更好，明示实际更新参数。动态课程若声称优于永久关闭，要给合适的单次撤除比较，而非只比永远开启。",
+    "exception": "最优单次撤除若利用测试oracle，会提供不同信息，应标记为oracle参考或在开发集选择，不伪称公平可部署基线。旧审查建议不代表这些实验已运行。",
+    "reference_file": "research-experiment-design/references/additional-history.md"
+  },
+  {
+    "skill": "research-experiment-design",
+    "lesson": "大实验前的pilot要产生可继续或停止的证据",
+    "source_thread": "01a12613-a8fb-74d3-be95-821802cd26e1",
+    "rollout_lines": [
+      113
+    ],
+    "source_role": "assistant",
+    "source_kind": "historical_child_assistant_audit_not_human_confirmation_or_current_reproduction",
+    "history": "审查估计旧方案每模型每arm五种子仅探测就约216万次生成，因此先pilot，而非直接扩大矩阵。",
+    "generalized_rule": "pilot至少回答协议是否可用、所需cell是否有足够覆盖、观察效应和不确定性是否可区分关键解释、全量成本由什么主导。资源账分开探测、训练、对照、重试和最终测试；减少规模时优先减少次要轴，保留识别所需的强对照。",
+    "exception": "本轮没有验证216万预算、运行pilot或制定适用于所有研究的阈值；样本规模和停止条件应从具体比较、依赖与成本推导。",
+    "reference_file": "research-experiment-design/references/additional-history.md"
+  },
+  {
+    "skill": "research-literature-mapping",
+    "lesson": "将现象线、比较单位线与训练决策线连起来",
+    "source_thread": "01a12613-7448-76c2-911c-00665cba18ee",
+    "rollout_lines": [
+      269,
+      460
+    ],
+    "source_role": "assistant",
+    "source_kind": "historical_child_assistant_audit_not_human_confirmation_or_current_reproduction",
+    "history": "历史第一轮从SKILL0的helpfulness动态、CoBRA在线margin与CounterCredit固定pre-call比较建立关系；第二轮加入MED检查点漂移，迫使研究问题进一步缩窄，并明确停止扩展检索。",
+    "generalized_rule": "地图按能回答的问题连边，而非只按算法名分文件夹。把“随训练变化的现象”“同题/固定状态的分支比较”“是否在线更新决策”作为可交叉检索线，查其交集后再安排阅读顺序。发现高相似工作时更新问题地图，而不是无限补泛相关工作。",
+    "exception": "本参考不提供当前检索完成证明，也不裁决当前新颖性；历史论文名仅说明检索结构，版本、发表状态与全文需在新任务重核。停止扩搜不等于停止必要的直接近邻核验。",
+    "reference_file": "research-literature-mapping/references/additional-history.md"
+  },
+  {
+    "skill": "research-paper-reading",
+    "lesson": "用边界算例检查讲解是否保持原公式语义",
+    "source_thread": "01a110d4-f22b-7ac1-ae83-67cd9b0c9c0d",
+    "rollout_lines": [
+      371,
+      469
+    ],
+    "source_role": "assistant",
+    "source_kind": "historical_child_assistant_audit_not_human_confirmation_or_current_reproduction",
+    "history": "交叉审查区分argmin求轨迹与min求成本；指出OTC的n更新/评分顺序会影响零调用轨迹奖励。CoBRA例子在lambda=epsilon=0.10恰好等门槛，严格不等号不入组；自编式号也曾错当原文式号。",
+    "generalized_rule": "讲完公式要至少走通一个会改变分支或量类型的边界：等于门槛、零次数、空集合/无正确轨迹等。给讲解公式编号时保留与原文编号映射；原文未说清顺序，就标影响与缺项，不擅补实现。",
+    "exception": "OTC/CoBRA结论是历史助手对当时PDF的审查，本轮未重跑其实现。边界数量随方法而定，不要求每篇固定若干算例，也不因规范含糊直接断言作者代码错误。",
+    "reference_file": "research-paper-reading/references/additional-history.md"
+  },
+  {
+    "skill": "research-paper-reading",
+    "lesson": "采样中的最好结果不是已知真实最优",
+    "source_thread": "01a110d5-0b94-7142-b997-fab922710c6e",
+    "rollout_lines": [
+      135,
+      270
+    ],
+    "source_role": "assistant",
+    "source_kind": "historical_child_assistant_audit_not_human_confirmation_or_current_reproduction",
+    "history": "OTC-GRPO的目标调用数来自已采样正确轨迹中的最少调用数，不是预知oracle；OTC-PPO则是调用数单调降奖，不能以一个机制概括两种变体。",
+    "generalized_rule": "在符号表标明量来自已观察样本、运行中估计、理论定义还是oracle。检查无正确轨迹时如何定义和更新；解释变体时逐个走数据来源与奖励，不凭共同名字合并。",
+    "exception": "这是精读中的估计语义，不表示采样目标没有价值；可靠程度取决于覆盖和协议，历史审查不是当前复现。",
+    "reference_file": "research-paper-reading/references/additional-history.md"
+  },
+  {
+    "skill": "research-paper-reading",
+    "lesson": "重复的提取文字可能对应不同动画状态",
+    "source_thread": "01a11032-52d4-7ab0-951c-a14e7e232ab9",
+    "rollout_lines": [
+      94,
+      147,
+      352
+    ],
+    "source_role": "assistant",
+    "source_kind": "historical_child_assistant_audit_not_human_confirmation_or_current_reproduction",
+    "history": "课程子任务发现图片页无可提取文字，Lecture1第80–86页文字高度重复；随后实际看画面，补出了BPE逐步合并以及日程、评分、时间线、内存层级等内容。",
+    "generalized_rule": "课程覆盖检查不能只用提取文本去重。重复页若属于动画或渐进构图，比较相邻帧中对象、颜色、连线与数字变化，归纳每一步的状态转换；图片页按实际图义决定是否讲解。",
+    "exception": "历史51/86页等为具体课程版本；动画页数与文件名不是通用要求。若只能获得静态PDF，说明看到了哪些帧，不能声称恢复未导出的动画或演讲口述。",
+    "reference_file": "research-paper-reading/references/additional-history.md"
+  }
+]

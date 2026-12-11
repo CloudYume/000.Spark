@@ -1,0 +1,6 @@
+interface:
+  display_name: "数学推导与假设审查"
+  short_description: "核对公式与假设的合法性，构造反例并修正条件、识别边界和结论"
+  default_prompt: "使用 $research-math-audit 审查这些推导和结论，给出成立条件、反例、修正证明及仍需验证的命题。"
+policy:
+  allow_implicit_invocation: true

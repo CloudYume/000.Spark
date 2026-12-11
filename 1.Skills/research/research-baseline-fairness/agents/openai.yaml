@@ -1,0 +1,4 @@
+interface:
+  display_name: "强基线与公平比较"
+  short_description: "选择强近邻与简单基线，核对监督、数据、调参和训练推理预算是否可比"
+  default_prompt: "使用 $research-baseline-fairness 为我的方法设计有说服力的强基线和公平比较协议。"

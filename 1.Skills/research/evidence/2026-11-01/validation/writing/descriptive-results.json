@@ -1,0 +1,48 @@
+{
+  "in_domain": {
+    "linear_matched": {
+      "mean_errors": 26.8,
+      "selective_error_percent": 3.8285714285714283,
+      "seeds": 5,
+      "test_cases": 1000,
+      "coverage_percent": 70
+    },
+    "max_softmax": {
+      "mean_errors": 34.4,
+      "selective_error_percent": 4.914285714285714,
+      "seeds": 5,
+      "test_cases": 1000,
+      "coverage_percent": 70
+    },
+    "mlp_extra_labels": {
+      "mean_errors": 21.8,
+      "selective_error_percent": 3.1142857142857143,
+      "seeds": 5,
+      "test_cases": 1000,
+      "coverage_percent": 70
+    }
+  },
+  "shift_domain": {
+    "linear_matched": {
+      "mean_errors": 49.8,
+      "selective_error_percent": 7.114285714285715,
+      "seeds": 5,
+      "test_cases": 1000,
+      "coverage_percent": 70
+    },
+    "max_softmax": {
+      "mean_errors": 48.8,
+      "selective_error_percent": 6.9714285714285715,
+      "seeds": 5,
+      "test_cases": 1000,
+      "coverage_percent": 70
+    },
+    "mlp_extra_labels": {
+      "mean_errors": 51.8,
+      "selective_error_percent": 7.4,
+      "seeds": 5,
+      "test_cases": 1000,
+      "coverage_percent": 70
+    }
+  }
+}

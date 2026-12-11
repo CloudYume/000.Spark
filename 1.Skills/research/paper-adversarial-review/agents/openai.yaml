@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文对抗审查"
+  short_description: "从方法、实验与论证反向检验论文，交付可定位、分优先级且有证据的审查意见"
+  default_prompt: "使用 $paper-adversarial-review，根据当前材料完成论文对抗审查，交付可审阅的实际结果。"

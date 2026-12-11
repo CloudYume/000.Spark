@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文论证主线与提纲"
+  short_description: "从研究材料建立主线、段落任务与问题方法证据映射，交付可审阅提纲"
+  default_prompt: "使用 $paper-storyline，基于我提供的研究材料建立论证主线与提纲，并标出每项主张的后文依据。"

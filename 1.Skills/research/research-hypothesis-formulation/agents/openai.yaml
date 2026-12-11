@@ -1,0 +1,6 @@
+interface:
+  display_name: "研究假设与形式化"
+  short_description: "把研究直觉变成变量清楚、可反驳且有最小验证协议的研究假设"
+  default_prompt: "使用 $research-hypothesis-formulation，把我的研究直觉转为明确变量、可证伪假设和最小验证方案。"
+policy:
+  allow_implicit_invocation: true

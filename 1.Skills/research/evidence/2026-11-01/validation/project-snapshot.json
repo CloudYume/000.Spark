@@ -1,0 +1,141 @@
+{
+  "root": "D:\\Code\\Agentic AI",
+  "entries": {
+    "navigation": [
+      {
+        "path": "README.md",
+        "exists": true,
+        "kind": "file"
+      },
+      {
+        "path": "manuscript/README.md",
+        "exists": true,
+        "kind": "file"
+      },
+      {
+        "path": "writing/README.md",
+        "exists": true,
+        "kind": "file"
+      },
+      {
+        "path": "literature/README.md",
+        "exists": true,
+        "kind": "file"
+      },
+      {
+        "path": "research-notes/README.md",
+        "exists": true,
+        "kind": "file"
+      },
+      {
+        "path": "coursework/README.md",
+        "exists": true,
+        "kind": "file"
+      }
+    ],
+    "manuscript": [
+      {
+        "path": "manuscript/source/manuscript/main.tex",
+        "exists": true,
+        "kind": "file"
+      },
+      {
+        "path": "manuscript/source/manuscript/sections",
+        "exists": true,
+        "kind": "directory"
+      },
+      {
+        "path": "manuscript/source/manuscript/tables",
+        "exists": true,
+        "kind": "directory"
+      },
+      {
+        "path": "manuscript/source/manuscript/figures",
+        "exists": true,
+        "kind": "directory"
+      },
+      {
+        "path": "manuscript/source/manuscript/bibliography/references.bib",
+        "exists": true,
+        "kind": "file"
+      },
+      {
+        "path": "manuscript/submission/manuscript.pdf",
+        "exists": true,
+        "kind": "file"
+      }
+    ],
+    "cover_letter": [
+      {
+        "path": "manuscript/source/cover-letter/main.tex",
+        "exists": true,
+        "kind": "file"
+      },
+      {
+        "path": "manuscript/submission/cover-letter.pdf",
+        "exists": true,
+        "kind": "file"
+      }
+    ],
+    "historical_materials": [
+      {
+        "path": "writing/v1",
+        "exists": true,
+        "kind": "directory"
+      },
+      {
+        "path": "writing/v2",
+        "exists": true,
+        "kind": "directory"
+      },
+      {
+        "path": "writing/figures",
+        "exists": true,
+        "kind": "directory"
+      },
+      {
+        "path": "writing/method-and-experiment-drafts",
+        "exists": true,
+        "kind": "directory"
+      },
+      {
+        "path": "literature/references",
+        "exists": true,
+        "kind": "directory"
+      },
+      {
+        "path": "literature/thematic-reading",
+        "exists": true,
+        "kind": "directory"
+      }
+    ]
+  },
+  "git": {
+    "repository": {
+      "ok": true,
+      "value": "D:/Code/Agentic AI"
+    },
+    "head": {
+      "ok": true,
+      "value": "38b06a1"
+    },
+    "branch": {
+      "ok": true,
+      "value": "main"
+    },
+    "status": {
+      "ok": true,
+      "value": ""
+    },
+    "origin": {
+      "ok": true,
+      "value": "https://github.com/CloudYume/CreditAssignProcess.git"
+    }
+  },
+  "scope": "Local paths and Git metadata only; does not verify PDF freshness, scientific claims, compilation, remote state, or experiments.",
+  "versions": {
+    "manuscript": "Current combined source; inspect its actual dependencies.",
+    "writing/v1": "Historical complete draft.",
+    "writing/v2": "Historical revisions of four standalone chapters; not a newer complete manuscript."
+  }
+}

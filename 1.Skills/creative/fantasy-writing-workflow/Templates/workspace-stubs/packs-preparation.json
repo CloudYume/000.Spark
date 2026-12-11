@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "scope": "clean-workflow-v1",
+  "global_rules": [
+    {
+      "source": "Ledger/chapter-plan.txt",
+      "quote": "全局禁则：未批准的设定与未来计划不得写成已发生事实。"
+    }
+  ],
+  "chapters": {}
+}

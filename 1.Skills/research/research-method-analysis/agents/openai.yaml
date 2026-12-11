@@ -1,0 +1,6 @@
+interface:
+  display_name: "方法理解与机制分析"
+  short_description: "从指定版本逐步解读方法，贯通符号、机制、执行过程与完整示例"
+  default_prompt: "使用 $research-method-analysis 解读指定版本的方法，给出符号映射、执行步骤、机制解释和贯穿示例。"
+policy:
+  allow_implicit_invocation: true

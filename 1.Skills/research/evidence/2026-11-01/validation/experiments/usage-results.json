@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-01",
+  "evaluator": "author_methods (independent of experiment skill author)",
+  "fixture_status": "explicitly synthetic seed logs; no model training",
+  "cross_review": "cross-review.md",
+  "computation": ["analyze_runs.py", "computed-results.json", "aggregates.csv", "paired-comparisons.csv", "computation.log"],
+  "tests": [
+    {"skill": "research-measurement-design", "artifact": "research-measurement-design.md", "synthetic_deliverable": "target, denominator, eligibility, inference information and acquisition protocol", "real_application": "proxy precision and coverage have different populations; actual formula dictionary", "status": "completed with missing call logs explicitly bounded"},
+    {"skill": "research-experiment-design", "artifact": "research-experiment-design.md", "synthetic_deliverable": "claim-evidence matrix, arms, splits, pilot and six-hour budget protocol", "real_application": "matched target/gradient controls for current gamma ablation and necessity claims", "status": "completed design; no training claimed"},
+    {"skill": "research-baseline-fairness", "artifact": "research-baseline-fairness.md", "synthetic_deliverable": "information, labels, compute and selection fairness ledger", "real_application": "512-episode alignment does not align total wall-clock; additional cost calculated", "status": "completed; derived-label conceptual issue fixed by author"},
+    {"skill": "research-ablation-diagnostics", "artifact": "research-ablation-diagnostics.md", "synthetic_deliverable": "label-budget x function-family and permutation/threshold diagnostic matrix", "real_application": "gamma=0 retains A on D; never credited is too strong", "status": "completed at formula/source level; code gradient execution not available"},
+    {"skill": "research-generalization-robustness", "artifact": "research-generalization-robustness.md", "synthetic_deliverable": "frozen/adapted transfer matrix and observed reversal", "real_application": "held retrieval and cross-tool transfer deltas calculated; conservative replacement paragraph", "status": "completed source interpretation; threshold provenance remains unknown"},
+    {"skill": "research-failure-analysis", "artifact": "research-failure-analysis.md", "synthetic_deliverable": "supported aggregate failure taxonomy, unknown causes and case acquisition protocol", "real_application": "cross-tool and proxy-budget failure regimes separated from speculative causes", "status": "completed bounded analysis; no fictitious case IDs"},
+    {"skill": "research-statistical-analysis", "artifact": "research-statistical-analysis.md", "synthetic_deliverable": "executed paired seed analysis, exploratory intervals, exact sign flip, Holm family and scope", "real_application": "three-seed spread and cost dispersion need explicit definitions and paired records", "status": "completed calculations; no instance-level bootstrap possible"},
+    {"skill": "research-results-audit", "artifact": "research-results-audit.md", "synthetic_deliverable": "hashed log reaggregation, error-rate correction and row heatmap normalization", "real_application": "five precise source-level conflicts and bounded rounding check", "status": "completed log reaggregation and source audit; no real training reproduction"}
+  ]
+}

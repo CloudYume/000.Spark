@@ -1,0 +1,4 @@
+interface:
+  display_name: "失败模式与反例分析"
+  short_description: "用真实样本建立失败分类、发生率与原因假说，形成可验证的下一轮诊断"
+  default_prompt: "使用 $research-failure-analysis 分析这些真实失败，给出分类、分母、代表案例、原因假说和诊断优先级。"

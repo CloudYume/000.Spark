@@ -1,0 +1,58 @@
+[
+  {
+    "skill": "research-question-discovery",
+    "reference": "C:\\Users\\CloudYume\\.codex\\skills\\research-question-discovery\\references\\additional-history.md",
+    "entry_sha256_before": "726f0709ff24df193dd12c3c78fc18a4e13f0b64ec9750dcc175d1a84c496ec8",
+    "entry_sha256_after": "6d7d349e719fd3651e9a0f28b3f8516d93e9520badf149e6c421cbb109d3cc81",
+    "only_append_to_core_entry": true
+  },
+  {
+    "skill": "research-novelty-positioning",
+    "reference": "C:\\Users\\CloudYume\\.codex\\skills\\research-novelty-positioning\\references\\additional-history.md",
+    "entry_sha256_before": "ebe557b5b31b94eea489b82ba7117f8da87198c5360b020a8970caf25c5b7ab3",
+    "entry_sha256_after": "323bad2412c95273af7c267b8657c106fbc0fa009bd03e810b565a834eada965",
+    "only_append_to_core_entry": true
+  },
+  {
+    "skill": "research-hypothesis-formulation",
+    "reference": "C:\\Users\\CloudYume\\.codex\\skills\\research-hypothesis-formulation\\references\\additional-history.md",
+    "entry_sha256_before": "52c69513e3071640cf7cbfc4a1b7850d4eeb7992668a125c06e571f226385cd6",
+    "entry_sha256_after": "585d6921320174ea4de9ab52c6fd8bc769a25e89cd218d5fc24e3d4f741618d4",
+    "only_append_to_core_entry": true
+  },
+  {
+    "skill": "research-math-audit",
+    "reference": "C:\\Users\\CloudYume\\.codex\\skills\\research-math-audit\\references\\additional-history.md",
+    "entry_sha256_before": "5b59823f6cfc29aa66163a28fa4000a3e8c536ebea36f89ef044d3f2cc949639",
+    "entry_sha256_after": "0e00f9a21af268a2b6ad325031152c72d754bad74a7e6c7f660a6431a7addea3",
+    "only_append_to_core_entry": true
+  },
+  {
+    "skill": "research-measurement-design",
+    "reference": "C:\\Users\\CloudYume\\.codex\\skills\\research-measurement-design\\references\\additional-history.md",
+    "entry_sha256_before": "9ed94323e4bcc2055f8b956d676fafc3c6eb59b25648d20a0fa96861e176d949",
+    "entry_sha256_after": "6ca2c71b54d5dfae2b0f47224b25e1dc5f19edc5b566e6bc644fb571bceba228",
+    "only_append_to_core_entry": true
+  },
+  {
+    "skill": "research-experiment-design",
+    "reference": "C:\\Users\\CloudYume\\.codex\\skills\\research-experiment-design\\references\\additional-history.md",
+    "entry_sha256_before": "e58a0842b643962f60d57d325b0cfadfbb2e1641050e4e26d4b1bae845a9bf88",
+    "entry_sha256_after": "48ea486b877b1cd3328556c178b3eb9a835faf3c07fa3ad8ff2d957a5646925a",
+    "only_append_to_core_entry": true
+  },
+  {
+    "skill": "research-literature-mapping",
+    "reference": "C:\\Users\\CloudYume\\.codex\\skills\\research-literature-mapping\\references\\additional-history.md",
+    "entry_sha256_before": "68072a5308f50b0010c85feded187b25dcf99f42e4c7527d6a593cbf7ce3661e",
+    "entry_sha256_after": "653e8b080c54e85fc204ec0b4fb341d86c4d28d93acfe35a0c7c6699b9d9d42b",
+    "only_append_to_core_entry": true
+  },
+  {
+    "skill": "research-paper-reading",
+    "reference": "C:\\Users\\CloudYume\\.codex\\skills\\research-paper-reading\\references\\additional-history.md",
+    "entry_sha256_before": "b0415e2b1f70d13ef851199214e2fed3991ef5126d47c95035a2bcfc79838e58",
+    "entry_sha256_after": "7bbc2b6a91c402dae8b6969036c600cc6c47b9fa28556f615d96ed64b60ea60e",
+    "only_append_to_core_entry": true
+  }
+]

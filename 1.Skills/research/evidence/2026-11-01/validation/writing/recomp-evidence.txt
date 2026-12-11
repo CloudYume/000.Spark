@@ -1,0 +1,295 @@
+PAGE 1
+RECOMP: I MPROVING RETRIEVAL -AUGMENTED LM S
+WITH COMPRESSION AND SELECTIVE AUGMENTATION
+Fangyuan Xu1, Weijia Shi2, Eunsol Choi1
+Department of Computer Science
+1The University of Texas at Austin
+2University of Washington
+{fangyuan,eunsol}@utexas.edu , swj0419@cs.washington.edu
+ABSTRACT
+Retrieving documents and prepending them in-context at inference time improves
+performance of language model (LMs) on a wide range of tasks. However, these
+documents, often spanning hundreds of words, make inference substantially more
+expensive. We propose compressing the retrieved documents into textual sum-
+maries prior to in-context integration. This not only reduces the computational
+costs but also relieves the burden of LMs to identify relevant information in long re-
+trieved documents. We present two compressors – an extractive compressor which
+selects useful sentences from retrieved documents and an abstractive compressor
+which generates summaries by synthesizing information from multiple documents.
+Both compressors are trained to improve LMs’ performance on end tasks when the
+generated summaries are prepended to the LMs’ input, while keeping the summary
+concise. If the retrieved documents are irrelevant to the input or offer no additional
+information to LM, our compressor can return an empty string, implementing
+selective augmentation. We evaluate our approach on language modeling task and
+open domain question answering task. We achieve a compression rate of as low as
+6% with minimal loss in performance for both tasks, significantly outperforming
+the off-the-shelf summarization models. We show that our compressors trained
+for one LM can transfer to other LMs on the language modeling task and provide
+summaries largely faithful to the retrieved documents.1
+1 I NTRODUCTION
+Retrieval-augmented language models (RALMs) (Khandelwal et al., 2019; Izacard et al., 2022; Lewis
+et al., 2020; Borgeaud et al., 2022) have shown impressive performance on knowledge-intensive tasks
+(Kwiatkowski et al., 2019; Petroni et al., 2021). Simply prepending retrieved documents to the input
+without updating the language models (LMs) (Shi et al., 2023b; Ram et al., 2023; Si et al., 2022)
+allows retrieval augmentation even for black-box LMs, but such approach comes with limitations.
+First, it increases computational costs as LMs now encode substantially more tokens. Second, even if
+we manage to adapt LMs to efficiently incorporate longer context (Beltagy et al., 2020; Zaheer et al.,
+2020), these models struggle to use all information in the context, frequently missing information
+placed in the middle (Liu et al., 2023). Third, prepending a large number of documents in-context
+can further confuse LMs with irrelevant information, degrading model performances (Mallen et al.,
+2022; Shi et al., 2023a).
+To overcome such limitations, we propose RECOMP (Retrieve, Compress, Prepend), an inter-
+mediate step for RALMs which compresses retrieved documents into a textual summary prior to
+in-context augmentation. Figure 1 illustrates our approach. The generated summary should be concise
+to maximize efficiency, be faithful to the retrieved evidence documents, and guide RALM to generate
+desired outputs when prepended to the input. To satisfy both efficiency and effectiveness constraints,
+our compressor strategically performs selective augmentation by generating an empty summary when
+the retrieved documents are irrelevant or unhelpful for target task.
+1Our code is available at https://github.com/carriex/recomp.
+1
+arXiv:2310.04408v1  [cs.CL]  6 Oct 2023
+PAGE 2
+RECOMP during inference
+moved from Smyrna, Tennessee, to 
+Nissan's facility in Canton, Mississippi. 
+Early US models include X, S and 
+PRO-4X, with a choice of 6-speed 
+manual or 5-speed automatic 
+transmissions, a choice of [...]
+moved from Smyrna, Tennessee, to 
+Nissan's facility in Canton, Mississippi. 
+Early US models include X, S and 
+PRO-4X, with a choice of 6-speed 
+manual or 5-speed automatic 
+transmissions, a choice of [...]
+moved from Smyrna, Tennessee, to 
+Nissan's facility in Canton, Mississippi. 
+Early US models include X, S and 
+PRO-4X, with a choice of 6-speed 
+manual or 5-speed automatic 
+transmissions, a choice of [...]
+moved from Smyrna, Tennessee, to 
+Nissan's facility in Canton, Mississippi. 
+Early US models include X, S and 
+PRO-4X, with a choice of 6-speed 
+manual or 5-speed automatic 
+transmissions, a choice of [...]
+moved from Smyrna, Tennessee, 
+to Nissan's facility in Canton, 
+Mississippi. Early US models 
+include X, S and PRO-4X, with a 
+choice of 6-speed manual…
+Retrieved documents D
+RECOMP 
+(58 tokens)
+Retrieve Compress Prepend
+No retrieval  (0 tokens)
+RALM  (749 tokens)
+2010
+❌
+✅2015
+Summary
+Input query x
+when did they 
+stop making the 
+nissan xterra?
+Blackbox 
+LM M 
+2015
+✅
+Compressor 
+The Nissan Xterra is a 
+front-engine, 2-wheel or 4-
+wheel drive, five-door …
+Figure 1: An illustration of RECOMP , which compresses retrieved documents into a texual summary
+before prepending it as input to a language model at inference time. The compressed summary guides
+the LM to generate the correct answer, while significantly reducing the computation costs required to
+encode the documents.
+We propose compressors: (1) Extractive compressor which selects relevant sentences from retrieved
+document set; (2) Abstractive compressor which generates a summary synthesizing information
+from multiple retrieved documents. Both compressors implement multi-document query-focused
+summarization (Xu & Lapata, 2020), where we summarize retrieved evidence document set with
+respect to the input query. As we aim to enable RALM to generate correct output when summary is
+prepended to the input query, we design training schemes to optimize the end task performance. Our
+extractive compressor is trained with a contrastive learning objective to identify sentences that lead to
+target outputs, and our abstractive compressor is distilled (West et al., 2022) from an extreme-scale
+LM (e.g. GPT-3), which achieves impressive summarization performance.
+Our experiments show that RECOMP can improve performance of frozen LMs on language model-
+ing (Merity et al., 2016) and three question answering datasets (Natural Questions (Kwiatkowski et al.,
+2019), TriviaQA (Joshi et al., 2017) and HotpotQA (Yang et al., 2018)), while prepending significantly
+fewer tokens compared to RALM without compression. We present two oracle compression methods
+– an extractive oracle which selects a sentence in evidence documents that leads to the best task
+performance and an abstractive oracle which chooses between a summary generated by extreme-scale
+LLM (e.g. GPT-3) and no retrieval augmentation that leads to the best task performance. Both oracle
+methods achieve a compression rate as low as 6% and significantly outperforms prepending full
+documents. Our trained compressors also show promising results. For language modelling, both
+trained compressors achieve a compression ratio of 25% with minimal performance drop. When
+applied to QA datasets, our best model compresses the documents to 5 - 10% of the original tokens
+with at most less than 10% relative performance drop. We conclude with careful analyses of our
+approach that reveal both its strength and weaknesses, thereby building foundation for future work.
+2 P ROBLEM FORMULATION : RECOMP
+Given an input sequence x, a target output sequence y and a set of N retrieved documents D
+([d1, d2, ...dN ]),2 RECOMP compresses retrieved documents D with respect to x into a summary
+s which captures core information in D relevant to x with significantly fewer tokens than D. Our
+architecture consists of two modules: compressor cθ and LM M. In this work, we assume a blackbox
+LM and train the compressor. Given the set of retrieved N documents ([d1, d2, ...dN ]) and the input
+sequence x, a compressor returns a token sequence s. We design our compressor to be substantially
+smaller than LM M, as we aim to reduce computational costs of encoding a set of retrieved documents.
+The output from compressor, s, should be: (1) Concise: The summary should be as short as possible
+to optimize efficiency. If the retrieved documents do not contain relevant information or retrieval
+augmentation is not necessary, s can be an empty sequence. (2) Effecive: when s is prepended to
+input sequence x and provided to LM M as a prompt, LM should generate the target output sequence
+y. (3) Faithful: s should be a faithful and interpretable summary of the input document set (i.e.,
+s must be entailed by the input document set ( [d1, d2, ...dN ])). We focus on training compressors
+for conciseness and effectiveness. We summarize the key ideas for our two compressors, extractive
+compressors and abstractive compressor here, and discuss their training schemes formally in Section 3.
+2Improving retriever is not the focus of this work, so we assume a set of retrieved documents are provided.
+2
+PAGE 3
+Extractive Compressor Given n sentences [s1, s2...sn] in the input document set ([d1, d2, ...dN ]),
+we train a dual encoder model encθ which embeds sentence si and the input sequence x into fixed-
+dimensional embeddings respectively. Their inner product represents how helpful it would be for the
+LM M to prepend si to the input x to generate y. The final summary s from the compressor will be a
+concatenation of top N sentences ranked by their inner product with the input. As this approach is
+extractive, we assume the faithfulness criteria is mostly satisfied.3
+Abstractive Compressor We train an encoder-decoder model encdecθ to serve as an abstractive
+compressor, which takes the input sequence x and a concatenation of retrieved document set D
+[d1; d2; ...dN ]) and output a summary s. Although we do not have human annotations to train this
+model, prior work (Goyal et al., 2022; Chen et al., 2023; Potluri et al., 2023) suggests that the extreme-
+scale LMs can generate good query-focused summaries when prompted carefully. Yet, using an
+extreme-scale model as the compressor is not desirable as we want the compressor to be substantially
+smaller than the LMs. Thus, we perform distillation (Hinton et al., 2015) of extreme-scale LMs to
+build a lightweight abstractive compressor encdecθ. We do not train specifically for faithfulness, but
+later manually evaluate the faithfulness in Section 6.
+3 L EARNING THE COMPRESSORS
+Our compressor resembles text summarization models in the output should be faithful to the original
+input, yet the main goal is different. Instead of capturing salient information for humans readers,
+compressors aim to produce a concise text that are useful for a LM on an end task. In this section,
+we describe how to train the extractive compressor ( §3.1) and the abstractive compressor ( §3.2)
+leveraging end task signals. Further training details can be found in the Appendix A.2.
+3.1 E XTRACTIVE COMPRESSION
+As we formulate extractive compression as a ranking problem, training extractive compressor re-
+sembles training a reranker for the retrieved documents4 with two differences. First, our compressor
+considers a different granularity of input (sentence) compared to the initial retrieval unit (paragraph).
+Second, the sentence is evaluated based on whether it is useful as input for the LM M on the
+downstream task (Shi et al., 2023b; Ram et al., 2023).
+Input: Base LM M, Compressor encθ, Training data
+{xi, Si, yi}T1 where xi is input, Si = {sj}n1 is a set of
+candidate sentences from the retrieved documents for xi,
+yi is the target answer, and score threshold ϵ.
+Output: An updated extractive compressor encoder
+encθ
+1: T ← ∅
+2: for i ∈ {1, . . . , T} do
+3: pi ← argMaxsj∈{Si}Score(M, yi, [sj; xi])
+4: for j ∈ {1, . . . , n} do
+5: L ← ∅
+6: if Score(M, yi, [sj; xi]) + ϵ <
+Score(M, yi, [pi; xi]) then
+7: L ← L ∪si
+8: if |L| > 0 then
+9: Ni ← argTop5sj∈L(⟨encθ(sj), encθ(xi)⟩)
+10: T ← T ∪ {(xi, pi, Ni)}
+11: encθ = Finetune(encθ, T )
+Figure 2: Learning an extractive compressor for lan-
+guage modeling task.
+Model We train a dual-encoder model
+encθ which encodes the input context x
+and the candidate sentence si separately.
+We obtain an embedding of x and si by
+taking the representation of the [CLS]
+token respectively, and compute their sim-
+ilarity by calculating the inner product of
+the two. We initialize our model with
+the contriever checkpoint (Izacard et al.,
+2021). This model consists of 110M pa-
+rameters, satisfying the efficiency desider-
+atum of compressor.
+Training Figure 2 presents pseudocode
+for training an extractive compressor with
+contrastive loss for the language modeling
+task. For each input query xi, we iden-
+tify positive and negative sentences from
+retrieved documents.
+For each pair of input sequence xi
+and candidate sentences sj, we measure
+3Recent work (Zhang et al., 2022) shows that extractive approach does not always preserve faithfulness, but
+such cases are still rare compared to abstractive approaches which can easily hallucinate.
+4Ram et al. (2023) proposes a document reranker based on a cross-encoder model, which is a similar set-up
+to our sentence selector, but less compute efficient.
+3
+PAGE 4
+Score(M, yi, [sj; xi]) = logpM (y| [sj; xi]), log likelihood assigned to target output according to LM
+M when candidate sentence is prepended to the input. We consider the sentence with the highest
+log likelihood as a positive example pi (line 3). To construct negative examples Ni = {nk}5k=1,
+we choose up to five sentences with top contriever score that has the log likelihood lower than the
+positive sentence for a threshold(line 6).
+Training a compressor for QA task works similarly, but scoring will evaluate whether the LM will
+generate the correct answer with summary prepended (change in line 6). Pseudo code for the QA tasks
+is in Figure 6 the Appendix. We train our encoder with a contrastive loss (Karpukhin et al., 2020a),
+maximizing the similarity between positive pairs (xi, pi) and minimize negative pairs (xi, Ni). The
+training objective is to minimize −log esim(xi ,pi )
+esim(xi ,pi )+Pnj ∈Ni esim(xi ,nj ) .
+Data For the language modeling task, we generate training data using the training split of the
+Wikitext-103 dataset, selecting the top 20 sentences from the top 5 BM25 retrieved documents for
+each input context x. For the QA tasks, we generate training data using the training split and consider
+the top 20 sentences from the top 5 contriever-ms-marco 5 retrieved documents. We report detailed
+statistics for the training data in Table 5 in the appendix. For each sentence from the retrieved
+documents, we prepend the Wikipedia page title to it to for decontextualization.
+3.2 A BSTRACTIVE COMPRESSION
+To train an abstractive compressor, we distill the query-focused summarization ability of extreme-
+scale LM by generating training dataset from it, filter the generated data, and train an encodedr
+decoder model from the filtered dataset (West et al., 2022). In contrast to prior work (Jung et al.,
+2023) which use intrinsic summarization metric for filtering, we use the LM’s performance on the
+end task with the generated summaries prepended for filtering. Fig. 3 presents pseudo algorithm for
+training the abstractive compressor.
+3.2.1 C REATING TRAINING DATASET FOR DISTILLATION
+Input: Teacher LM Mt, LM M, Summarization
+prompt set {pi}n1 , Compressor encdecθ, Training
+data {xi, Di, yi}T1 where xi is input, Di is the
+set of retrieved document for xi, yi is the target
+answer.
+Output: An updated encdecθ
+1: T ← ∅
+2: for i ∈ {1, . . . , T} do
+3: vr ← −∞
+4: for j ∈ {1, . . . , n} do
+5: sj = Decode(Mt, [pj; xi; Di])
+6: vj = Score(M, yi, [sj; xi])
+7: if vj > vr then
+8: st ← sj, vr ← vj
+9: vd = Score(M, yi, [xi])
+10: if vr < vd then
+11: T ← T ∪ {(xi, Di, ∅)}
+12: break
+13: T ← T ∪ {(xi, Di, st)}
+14: encdecθ = Finetune(encdecθ, T)
+Figure 3: Learning an abstractive compressor for
+language modeling task.
+Generation From Teacher Model For the
+language modeling task, we manually construct
+four prompts to summarize evidence document
+set ({pi}n1 ).6 Given an input xi, a retrieved doc-
+ument set Di, and a prompt pj to summarize the
+document set with respect to the input, GPT-3.5
+7 generates a summary (line 3).
+Filtering with Critic After generating a sum-
+mary for each prompt template, we select the
+summary which results in the highest end task
+performance for each example ( st) as the tar-
+get summary (line 4-8). Score(M, yi, [sj; xi])
+is the same as the extractive compressor above.
+We then compare the end task performance with
+the target summary prepended and with input
+xi only (i.e. no retrieval) on base model M
+(line 6). If the end task performance gets worse
+(e.g., increase in perplexity) when prepending
+the summary, we set the target summary to an
+empty string (line 7), otherwise we add the tar-
+get summary to the training set (line 9). This
+allows for selective augmentation and mitigates
+the risk of prepending irrelevant documents.
+5https://huggingface.co/facebook/contriever-msmarco
+6The exact prompts can be found in Table 6 in A.2.
+7We use gpt-3.5-turbo in all our experiments.
+4

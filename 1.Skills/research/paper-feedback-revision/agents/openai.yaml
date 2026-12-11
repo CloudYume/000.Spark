@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文反馈落实与修订"
+  short_description: "把外部反馈落实到指定稿件，处理意见冲突、保护范围与证据缺口并交付修改稿及说明"
+  default_prompt: "使用 $paper-feedback-revision，根据当前材料完成论文反馈落实与修订，交付可审阅的实际结果。"

@@ -1,0 +1,1286 @@
+[
+  {
+    "skill": "research-question-discovery",
+    "lesson": "研究问题发现的历史纠正与通用工作方法",
+    "source_thread": "01a125cb-8dcf-71f2-ad58-cd8c63cf4f77",
+    "rollout_lines": [
+      146,
+      193,
+      242,
+      258,
+      669
+    ],
+    "source_role": "user",
+    "generalized_rule": "领域阅读、具体问题、反例、价值判断与最小验证形成连续推进链",
+    "exception": "项目的工具价值问题与单峰假设不作为通用研究结论",
+    "source_files": [
+      "research-notes/tool-value-drift-problem-formulation-and-validation.md",
+      "research-notes/reviews/literature-second-review-and-manuscript-revision-notes.md"
+    ],
+    "source_files_note": "所列为与该skill对应的实际只读材料；具体经验见自带history-lessons。部分长材料按相关章节读取，未声称全文核查。"
+  },
+  {
+    "skill": "research-novelty-positioning",
+    "lesson": "创新核查与定位的历史纠正与通用工作方法",
+    "source_thread": "01a125cb-8dcf-71f2-ad58-cd8c63cf4f77",
+    "rollout_lines": [
+      193,
+      242
+    ],
+    "source_role": "user",
+    "generalized_rule": "拆解贡献类型并以直接近邻检验实际新增内容",
+    "exception": "工具非单调现象及旧助手近邻结论需按具体原文重核",
+    "source_files": [
+      "research-notes/reviews/literature-second-review-and-manuscript-revision-notes.md",
+      "research-notes/tool-value-drift-argumentation-and-review.md"
+    ],
+    "source_files_note": "所列为与该skill对应的实际只读材料；具体经验见自带history-lessons。部分长材料按相关章节读取，未声称全文核查。"
+  },
+  {
+    "skill": "research-novelty-positioning",
+    "lesson": "创新核查与定位的历史纠正与通用工作方法",
+    "source_thread": "01a12b42-9ef3-7f83-99e2-e27a634b900a",
+    "rollout_lines": [
+      3111
+    ],
+    "source_role": "user",
+    "generalized_rule": "创新审查以用户指定新版为对象",
+    "exception": "历史版本仅供比较修改链",
+    "source_files": [
+      "research-notes/reviews/literature-second-review-and-manuscript-revision-notes.md",
+      "research-notes/tool-value-drift-argumentation-and-review.md"
+    ],
+    "source_files_note": "所列为与该skill对应的实际只读材料；具体经验见自带history-lessons。部分长材料按相关章节读取，未声称全文核查。"
+  },
+  {
+    "skill": "research-hypothesis-formulation",
+    "lesson": "研究假设与形式化的历史纠正与通用工作方法",
+    "source_thread": "01a125cb-8dcf-71f2-ad58-cd8c63cf4f77",
+    "rollout_lines": [
+      193,
+      242
+    ],
+    "source_role": "user",
+    "generalized_rule": "将能力、增量与量词分开，用反例收窄可证伪假设",
+    "exception": "toy反例不证明真实训练中的频率或单峰",
+    "source_files": [
+      "research-notes/tool-value-drift-problem-formulation-and-validation.md",
+      "research-notes/reviews/theory-and-measurement-review.md",
+      "research-notes/reviews/theory-and-measurement-second-review.md"
+    ],
+    "source_files_note": "所列为与该skill对应的实际只读材料；具体经验见自带history-lessons。部分长材料按相关章节读取，未声称全文核查。"
+  },
+  {
+    "skill": "research-method-analysis",
+    "lesson": "方法理解与机制分析的历史纠正与通用工作方法",
+    "source_thread": "01a12b42-9ef3-7f83-99e2-e27a634b900a",
+    "rollout_lines": [
+      3080,
+      3111
+    ],
+    "source_role": "user",
+    "generalized_rule": "按指定新版本从原词重建解释，贯通故事与公式",
+    "exception": "不将旧版本q/z或架构带入新稿",
+    "source_files": [
+      "manuscript/source/manuscript/sections/methods.tex"
+    ],
+    "source_files_note": "所列为与该skill对应的实际只读材料；具体经验见自带history-lessons。部分长材料按相关章节读取，未声称全文核查。"
+  },
+  {
+    "skill": "research-method-analysis",
+    "lesson": "方法理解与机制分析的历史纠正与通用工作方法",
+    "source_thread": "01a16cbd-4166-7622-a8bd-7ff7fa6a5fbe",
+    "rollout_lines": [
+      253
+    ],
+    "source_role": "user",
+    "generalized_rule": "区分标签、操作性支持规则、中心化增量及基础优势",
+    "exception": "具体q/z/s定义只属于当时反馈版",
+    "source_files": [
+      "manuscript/source/manuscript/sections/methods.tex"
+    ],
+    "source_files_note": "所列为与该skill对应的实际只读材料；具体经验见自带history-lessons。部分长材料按相关章节读取，未声称全文核查。",
+    "source_kind": "user-approved plan"
+  },
+  {
+    "skill": "research-method-design",
+    "lesson": "方法机制设计的历史纠正与通用工作方法",
+    "source_thread": "01a125cb-8dcf-71f2-ad58-cd8c63cf4f77",
+    "rollout_lines": [
+      146,
+      193
+    ],
+    "source_role": "user",
+    "generalized_rule": "机制设计需落到真实信息流、参数与可执行规则",
+    "exception": "不能默认Agent架构有独立决策大脑",
+    "source_files": [
+      "manuscript/source/manuscript/sections/methods.tex",
+      "research-notes/reviews/narrative-and-experiment-design-second-adversarial-review.md"
+    ],
+    "source_files_note": "所列为与该skill对应的实际只读材料；具体经验见自带history-lessons。部分长材料按相关章节读取，未声称全文核查。"
+  },
+  {
+    "skill": "research-method-design",
+    "lesson": "方法机制设计的历史纠正与通用工作方法",
+    "source_thread": "01a16cbd-4166-7622-a8bd-7ff7fa6a5fbe",
+    "rollout_lines": [
+      253
+    ],
+    "source_role": "user",
+    "generalized_rule": "支持规则与最优动作保证分开，代理覆盖范围明确",
+    "exception": "q/z规则仅为项目案例",
+    "source_files": [
+      "manuscript/source/manuscript/sections/methods.tex",
+      "research-notes/reviews/narrative-and-experiment-design-second-adversarial-review.md"
+    ],
+    "source_files_note": "所列为与该skill对应的实际只读材料；具体经验见自带history-lessons。部分长材料按相关章节读取，未声称全文核查。",
+    "source_kind": "user-approved plan"
+  },
+  {
+    "skill": "research-math-audit",
+    "lesson": "数学推导与假设审查的历史纠正与通用工作方法",
+    "source_thread": "01a125cb-8dcf-71f2-ad58-cd8c63cf4f77",
+    "rollout_lines": [
+      193
+    ],
+    "source_role": "user",
+    "generalized_rule": "检查对象、量词、局部全局及充分必要条件，并用反例收窄结论",
+    "exception": "反例只限其明确模型假设，不转为真实训练定律",
+    "source_files": [
+      "research-notes/reviews/theory-and-measurement-review.md",
+      "research-notes/reviews/theory-and-measurement-second-review.md",
+      "research-notes/tool-value-drift-argumentation-and-review.md"
+    ],
+    "source_files_note": "所列为与该skill对应的实际只读材料；具体经验见自带history-lessons。部分长材料按相关章节读取，未声称全文核查。"
+  },
+  {
+    "skill": "research-training-inference-design",
+    "lesson": "训练与推理闭环的历史纠正与通用工作方法",
+    "source_thread": "01a125cb-8dcf-71f2-ad58-cd8c63cf4f77",
+    "rollout_lines": [
+      193
+    ],
+    "source_role": "user",
+    "generalized_rule": "参数更新应按真实计算图定位而非虚构独立Agent模块",
+    "exception": "新项目可确有多模块架构，需据源码判断",
+    "source_files": [
+      "manuscript/source/manuscript/sections/methods.tex",
+      "research-notes/reviews/theory-and-measurement-review.md"
+    ],
+    "source_files_note": "所列为与该skill对应的实际只读材料；具体经验见自带history-lessons。部分长材料按相关章节读取，未声称全文核查。"
+  },
+  {
+    "skill": "research-training-inference-design",
+    "lesson": "训练与推理闭环的历史纠正与通用工作方法",
+    "source_thread": "01a16cbd-4166-7622-a8bd-7ff7fa6a5fbe",
+    "rollout_lines": [
+      253
+    ],
+    "source_role": "user",
+    "generalized_rule": "分别追踪标签、代理覆盖、支持规则与基础优势",
+    "exception": "训练金标不必在推理可得，关键是实际决策接口是否依赖",
+    "source_files": [
+      "manuscript/source/manuscript/sections/methods.tex",
+      "research-notes/reviews/theory-and-measurement-review.md"
+    ],
+    "source_files_note": "所列为与该skill对应的实际只读材料；具体经验见自带history-lessons。部分长材料按相关章节读取，未声称全文核查。",
+    "source_kind": "user-approved plan"
+  },
+  {
+    "skill": "research-method-writing",
+    "lesson": "Methods组织与写作的历史纠正与通用工作方法",
+    "source_thread": "01a12b42-9ef3-7f83-99e2-e27a634b900a",
+    "rollout_lines": [
+      3080,
+      3111
+    ],
+    "source_role": "user",
+    "generalized_rule": "以指定版本的方法事实和理解依赖组织连贯说明",
+    "exception": "历史讲故事需求不要求所有Methods采用叙事体",
+    "source_files": [
+      "manuscript/source/manuscript/sections/methods.tex"
+    ],
+    "source_files_note": "所列为与该skill对应的实际只读材料；具体经验见自带history-lessons。部分长材料按相关章节读取，未声称全文核查。"
+  },
+  {
+    "skill": "research-method-writing",
+    "lesson": "Methods组织与写作的历史纠正与通用工作方法",
+    "source_thread": "01a16cbd-4166-7622-a8bd-7ff7fa6a5fbe",
+    "rollout_lines": [
+      253,
+      807,
+      823,
+      873,
+      897
+    ],
+    "source_role": "user",
+    "generalized_rule": "在正确位置写必要定义与条件，直接交付成稿，避免防御性堆叠",
+    "exception": "直接表达不允许夸大因果性、最优性或部署闭合",
+    "source_files": [
+      "manuscript/source/manuscript/sections/methods.tex"
+    ],
+    "source_files_note": "所列为与该skill对应的实际只读材料；具体经验见自带history-lessons。部分长材料按相关章节读取，未声称全文核查。",
+    "source_kind": "user and user-approved plan"
+  },
+  {
+    "skill": "research-measurement-design",
+    "lesson": "实验应验证领域失败、主结果、消融、迁移与局限。",
+    "source_thread": "01a148ed-74db-7b33-a130-a2c168863462",
+    "rollout_lines": [
+      10
+    ],
+    "source_role": "user",
+    "generalized_rule": "先让每个测量回答明确问题，不能指标列表代替目标。",
+    "exception": "用户所述“证明理论正确”应落实为可排除的解释，不自动成为因果证明。",
+    "source_files": [
+      "research-notes/reviews/theory-and-measurement-review.md §2–3、§7–10",
+      "research-notes/reviews/theory-and-measurement-second-review.md §2–5"
+    ]
+  },
+  {
+    "skill": "research-measurement-design",
+    "lesson": "用户纠正热图每行之和为1。",
+    "source_thread": "01a148ed-74db-7b33-a130-a2c168863462",
+    "rollout_lines": [
+      139
+    ],
+    "source_role": "user",
+    "generalized_rule": "先定义联合/条件总体和分母，再求和或审查分区。",
+    "exception": "这不修复另一版本不同图中的联合四格冲突。",
+    "source_files": [
+      "research-notes/reviews/theory-and-measurement-review.md §2–3、§7–10",
+      "research-notes/reviews/theory-and-measurement-second-review.md §2–5"
+    ]
+  },
+  {
+    "skill": "research-measurement-design",
+    "lesson": "历史审稿区分一次无工具失败与能力真值。",
+    "source_thread": "01a18851-f25f-7533-a231-8c040b182b3d",
+    "rollout_lines": [
+      139
+    ],
+    "source_role": "assistant",
+    "generalized_rule": "一次结果、目标能力和个体因果必要性分开。",
+    "exception": "针对指定PDF的历史评价；不宣告所有当前方法有相同错误。",
+    "source_files": [
+      "research-notes/reviews/theory-and-measurement-review.md §2–3、§7–10",
+      "research-notes/reviews/theory-and-measurement-second-review.md §2–5"
+    ]
+  },
+  {
+    "skill": "research-experiment-design",
+    "lesson": "用户按设置、问题、主结果、消融、跨域、失败理解实验。",
+    "source_thread": "01a148ed-74db-7b33-a130-a2c168863462",
+    "rollout_lines": [
+      10
+    ],
+    "source_role": "user",
+    "generalized_rule": "用六类问题组织整套证据链，逐项连到研究主张。",
+    "exception": "不是所有论文必须六个等长小节，也不能把消融掉分当唯一理论证明。",
+    "source_files": [
+      "research-notes/reviews/narrative-and-experiment-design-review.md §5–8",
+      "research-notes/reviews/narrative-and-experiment-design-second-adversarial-review.md P0/P1、§5"
+    ]
+  },
+  {
+    "skill": "research-experiment-design",
+    "lesson": "历史审稿要求核对来源、公平监督对照和部署流程。",
+    "source_thread": "01a18851-f25f-7533-a231-8c040b182b3d",
+    "rollout_lines": [
+      139
+    ],
+    "source_role": "assistant",
+    "generalized_rule": "先确定对照能够排除什么解释，再扩大运行规模。",
+    "exception": "补充实验属于建议，历史未证实已实际执行。",
+    "source_files": [
+      "research-notes/reviews/narrative-and-experiment-design-review.md §5–8",
+      "research-notes/reviews/narrative-and-experiment-design-second-adversarial-review.md P0/P1、§5"
+    ]
+  },
+  {
+    "skill": "research-baseline-fairness",
+    "lesson": "历史审稿建议同q/z标签、同采样预算的简单决策监督对照。",
+    "source_thread": "01a18851-f25f-7533-a231-8c040b182b3d",
+    "rollout_lines": [
+      139
+    ],
+    "source_role": "assistant",
+    "generalized_rule": "把额外信息与学习机制分开，用同标签强简单基线检验。",
+    "exception": "该对照在历史中是建议，不是已有实验；q/z不作为通用标签名。",
+    "source_files": [
+      "research-notes/reviews/narrative-and-experiment-design-second-adversarial-review.md P0强基线、公平预算",
+      "research-notes/reviews/narrative-and-experiment-design-review.md §8预算透明",
+      "manuscript/source/manuscript/tables/tab-main-comparison.tex"
+    ]
+  },
+  {
+    "skill": "research-baseline-fairness",
+    "lesson": "主结果与消融应能回答方法是否有效及作用原因。",
+    "source_thread": "01a148ed-74db-7b33-a130-a2c168863462",
+    "rollout_lines": [
+      10
+    ],
+    "source_role": "user",
+    "generalized_rule": "基线选择直接连接研究贡献和竞争解释。",
+    "exception": "不是每篇研究必须相同基线类别或数量。",
+    "source_files": [
+      "research-notes/reviews/narrative-and-experiment-design-second-adversarial-review.md P0强基线、公平预算",
+      "research-notes/reviews/narrative-and-experiment-design-review.md §8预算透明",
+      "manuscript/source/manuscript/tables/tab-main-comparison.tex"
+    ]
+  },
+  {
+    "skill": "research-ablation-diagnostics",
+    "lesson": "用户要求消融解释效果不是偶然且与理论对应。",
+    "source_thread": "01a148ed-74db-7b33-a130-a2c168863462",
+    "rollout_lines": [
+      10
+    ],
+    "source_role": "user",
+    "generalized_rule": "把机制命题转成竞争解释和诊断性干预，而非仅列掉分。",
+    "exception": "观察支持机制，不自动证明理论唯一正确。",
+    "source_files": [
+      "manuscript/source/manuscript/tables/tab-representation.tex",
+      "manuscript/source/manuscript/sections/experiments.tex 消融段",
+      "research-notes/reviews/narrative-and-experiment-design-review.md §5"
+    ]
+  },
+  {
+    "skill": "research-ablation-diagnostics",
+    "lesson": "历史评价指出gamma=0仍接收回答优势，不同token仍更新共享参数。",
+    "source_thread": "01a18851-f25f-7533-a231-8c040b182b3d",
+    "rollout_lines": [
+      139
+    ],
+    "source_role": "assistant",
+    "generalized_rule": "按真实目标/计算图命名消融，检查仍存在的训练信号。",
+    "exception": "gamma和token是历史案例，不是通用算法假设。",
+    "source_files": [
+      "manuscript/source/manuscript/tables/tab-representation.tex",
+      "manuscript/source/manuscript/sections/experiments.tex 消融段",
+      "research-notes/reviews/narrative-and-experiment-design-review.md §5"
+    ]
+  },
+  {
+    "skill": "research-ablation-diagnostics",
+    "lesson": "提出同标签简单决策监督控制，区分标签与双通道贡献。",
+    "source_thread": "01a18851-f25f-7533-a231-8c040b182b3d",
+    "rollout_lines": [
+      139
+    ],
+    "source_role": "assistant",
+    "generalized_rule": "用等信息简单替代排除额外监督解释。",
+    "exception": "这是待补对照，不能写成已测结果。",
+    "source_files": [
+      "manuscript/source/manuscript/tables/tab-representation.tex",
+      "manuscript/source/manuscript/sections/experiments.tex 消融段",
+      "research-notes/reviews/narrative-and-experiment-design-review.md §5"
+    ]
+  },
+  {
+    "skill": "research-generalization-robustness",
+    "lesson": "用户将跨域泛化列为实验独立环节，要求回答模块是否可移植。",
+    "source_thread": "01a148ed-74db-7b33-a130-a2c168863462",
+    "rollout_lines": [
+      10
+    ],
+    "source_role": "user",
+    "generalized_rule": "迁移需明确变化轴、适配权限和与主张相匹配的目标单元。",
+    "exception": "用户提纲不意味着任何固定数量的数据集就足够。",
+    "source_files": [
+      "research-notes/reviews/narrative-and-experiment-design-review.md §5–7",
+      "research-notes/reviews/narrative-and-experiment-design-second-adversarial-review.md"
+    ]
+  },
+  {
+    "skill": "research-generalization-robustness",
+    "lesson": "历史PDF评价指出held-out retrieval行为改善但EM未超过基线，并出现跨工具族退化。",
+    "source_thread": "01a18851-f25f-7533-a231-8c040b182b3d",
+    "rollout_lines": [
+      139
+    ],
+    "source_role": "assistant",
+    "generalized_rule": "将行为、覆盖和最终任务收益分别评价；负迁移保留在范围判断中。",
+    "exception": "历史数值仅属于指定PDF版本，不冒充当前日志复现。",
+    "source_files": [
+      "research-notes/reviews/narrative-and-experiment-design-review.md §5–7",
+      "research-notes/reviews/narrative-and-experiment-design-second-adversarial-review.md"
+    ]
+  },
+  {
+    "skill": "research-failure-analysis",
+    "lesson": "用户把失败模式与边界作为实验结果之后需要明确回答的环节。",
+    "source_thread": "01a148ed-74db-7b33-a130-a2c168863462",
+    "rollout_lines": [
+      10
+    ],
+    "source_role": "user",
+    "generalized_rule": "从真实失败归纳条件和影响，并为主要解释设计下一轮诊断。",
+    "exception": "失败分析不是固定追加一段泛泛局限。",
+    "source_files": [
+      "research-notes/reviews/theory-and-measurement-review.md §2.3、11",
+      "research-notes/reviews/narrative-and-experiment-design-review.md §7"
+    ]
+  },
+  {
+    "skill": "research-failure-analysis",
+    "lesson": "历史评价区分一次独立回答失败、实际能力不足及工具信息是否必要。",
+    "source_thread": "01a18851-f25f-7533-a231-8c040b182b3d",
+    "rollout_lines": [
+      139
+    ],
+    "source_role": "assistant",
+    "generalized_rule": "将可观察错误与潜在原因分层；需要受控干预而非由单条轨迹断言原因。",
+    "exception": "一个具体随机翻转不提供唯一反事实耦合。",
+    "source_files": [
+      "research-notes/reviews/theory-and-measurement-review.md §2.3、11",
+      "research-notes/reviews/narrative-and-experiment-design-review.md §7"
+    ]
+  },
+  {
+    "skill": "research-failure-analysis",
+    "lesson": "历史PDF的局部行为提升没有自动转成held-out任务收益。",
+    "source_thread": "01a18851-f25f-7533-a231-8c040b182b3d",
+    "rollout_lines": [
+      139
+    ],
+    "source_role": "assistant",
+    "generalized_rule": "用任务结果、覆盖及基线不一致样本定位真实失效，而非只看内部指标。",
+    "exception": "历史评价不是已完成的根因实验证据。",
+    "source_files": [
+      "research-notes/reviews/theory-and-measurement-review.md §2.3、11",
+      "research-notes/reviews/narrative-and-experiment-design-review.md §7"
+    ]
+  },
+  {
+    "skill": "research-statistical-analysis",
+    "lesson": "用户纠正热图每行归一，要求解释分区与转变。",
+    "source_thread": "01a148ed-74db-7b33-a130-a2c168863462",
+    "rollout_lines": [
+      139
+    ],
+    "source_role": "user",
+    "generalized_rule": "统计量先确认条件总体与分母；不能混加条件概率。",
+    "exception": "归一规则具体取决于图定义，不固定所有热图行和为1。",
+    "source_files": [
+      "research-notes/reviews/theory-and-measurement-review.md §2.3、10",
+      "research-notes/reviews/narrative-and-experiment-design-review.md §6.2–6.4"
+    ]
+  },
+  {
+    "skill": "research-statistical-analysis",
+    "lesson": "历史评价指出均值差与观察翻转/潜在机制不能混同。",
+    "source_thread": "01a18851-f25f-7533-a231-8c040b182b3d",
+    "rollout_lines": [
+      139
+    ],
+    "source_role": "assistant",
+    "generalized_rule": "配对协议和样本层级进入目标量与区间定义。",
+    "exception": "共享随机种子不自动提供唯一的因果耦合。",
+    "source_files": [
+      "research-notes/reviews/theory-and-measurement-review.md §2.3、10",
+      "research-notes/reviews/narrative-and-experiment-design-review.md §6.2–6.4"
+    ]
+  },
+  {
+    "skill": "research-results-audit",
+    "lesson": "用户要求逐图解释并纠正热图每行归一。",
+    "source_thread": "01a148ed-74db-7b33-a130-a2c168863462",
+    "rollout_lines": [
+      83,
+      139
+    ],
+    "source_role": "user",
+    "generalized_rule": "先重建图的条件总体与归一规则，再判断格子、分区和翻转。",
+    "exception": "只有同一总体的联合分区才要求整体加和为1。",
+    "source_files": [
+      "manuscript/source/manuscript/sections/experiments.tex",
+      "manuscript/source/manuscript/tables/tab-main-comparison.tex",
+      "manuscript/source/manuscript/tables/tab-representation.tex",
+      "research-notes/reviews/theory-and-measurement-review.md §9–10"
+    ]
+  },
+  {
+    "skill": "research-results-audit",
+    "lesson": "旧PDF评价记录Figure5/Table7冲突和联合四格138.8%，指出必须查原始日志。",
+    "source_thread": "01a18851-f25f-7533-a231-8c040b182b3d",
+    "rollout_lines": [
+      139
+    ],
+    "source_role": "assistant",
+    "generalized_rule": "建立冲突台账，沿日志和聚合查首次分歧，未获来源不挑数。",
+    "exception": "只凭PDF可确认表达矛盾，不能确认哪份原始结果真实。",
+    "source_files": [
+      "manuscript/source/manuscript/sections/experiments.tex",
+      "manuscript/source/manuscript/tables/tab-main-comparison.tex",
+      "manuscript/source/manuscript/tables/tab-representation.tex",
+      "research-notes/reviews/theory-and-measurement-review.md §9–10"
+    ]
+  },
+  {
+    "skill": "research-results-audit",
+    "lesson": "历史评价强调内部候选一致性不等于真实正确性，记录/代理标签来源需要澄清。",
+    "source_thread": "01a18851-f25f-7533-a231-8c040b182b3d",
+    "rollout_lines": [
+      139
+    ],
+    "source_role": "assistant",
+    "generalized_rule": "指标名称、标签来源及实际可见信息都进入结果追溯。",
+    "exception": "本文未实现通用训练复现系统，也未重新生成项目结果。",
+    "source_files": [
+      "manuscript/source/manuscript/sections/experiments.tex",
+      "manuscript/source/manuscript/tables/tab-main-comparison.tex",
+      "manuscript/source/manuscript/tables/tab-representation.tex",
+      "research-notes/reviews/theory-and-measurement-review.md §9–10"
+    ]
+  },
+  {
+    "skill": "paper-storyline",
+    "lesson": "先定交付层级，再建立问题—方法—证据映射",
+    "source_thread": "01a14a3c-a535-7a41-8e63-05f05514dde1",
+    "rollout_lines": [
+      712,
+      864,
+      928,
+      1173,
+      1322,
+      1351
+    ],
+    "source_role": "user",
+    "generalized_rule": "先定交付层级，再建立问题—方法—证据映射",
+    "exception": "用户指定全文或固定模板时以本轮要求为准"
+  },
+  {
+    "skill": "paper-storyline",
+    "lesson": "独立章节提纲不自动等于合稿",
+    "source_thread": "01a16cbd-4166-7622-a8bd-7ff7fa6a5fbe",
+    "rollout_lines": [
+      253
+    ],
+    "source_role": "user",
+    "generalized_rule": "独立章节提纲不自动等于合稿",
+    "exception": "后续明确要求合稿时更新交付对象"
+  },
+  {
+    "skill": "paper-abstract",
+    "lesson": "摘要每句对应当前定义、数值与证据，分清指标和状态",
+    "source_thread": "01a18851-f25f-7533-a231-8c040b182b3d",
+    "rollout_lines": [
+      139
+    ],
+    "source_role": "assistant",
+    "generalized_rule": "摘要每句对应当前定义、数值与证据，分清指标和状态",
+    "exception": "历史审查只是该PDF结论；本轮应重新核对目标稿"
+  },
+  {
+    "skill": "paper-abstract",
+    "lesson": "直接叙述真实结果，减少反复防守措辞",
+    "source_thread": "01a16cbd-4166-7622-a8bd-7ff7fa6a5fbe",
+    "rollout_lines": [
+      823,
+      873,
+      897
+    ],
+    "source_role": "user",
+    "generalized_rule": "直接叙述真实结果，减少反复防守措辞",
+    "exception": "必要条件影响含义时仍需准确表达"
+  },
+  {
+    "skill": "paper-introduction",
+    "lesson": "背景到问题逐层收束，贡献在后文兑现",
+    "source_thread": "01a14a3c-a535-7a41-8e63-05f05514dde1",
+    "rollout_lines": [
+      864,
+      928,
+      1173
+    ],
+    "source_role": "user",
+    "generalized_rule": "背景到问题逐层收束，贡献在后文兑现",
+    "exception": "段数随任务而定"
+  },
+  {
+    "skill": "paper-introduction",
+    "lesson": "局部数字偏好需要明确对象和版本",
+    "source_thread": "01a15cab-a04d-7e90-86c8-2fd6f961e5b0",
+    "rollout_lines": [
+      209,
+      370
+    ],
+    "source_role": "user",
+    "generalized_rule": "局部数字偏好需要明确对象和版本",
+    "exception": "不永久禁止数值或引用编号"
+  },
+  {
+    "skill": "paper-introduction",
+    "lesson": "直接科学叙述替代反复防守",
+    "source_thread": "01a16cbd-4166-7622-a8bd-7ff7fa6a5fbe",
+    "rollout_lines": [
+      253,
+      807,
+      823,
+      897
+    ],
+    "source_role": "user",
+    "generalized_rule": "直接科学叙述替代反复防守",
+    "exception": "不能放宽事实强度"
+  },
+  {
+    "skill": "paper-related-work",
+    "lesson": "以比较轴组织递进RW，充分引用但不凑数量",
+    "source_thread": "01a14a3c-a535-7a41-8e63-05f05514dde1",
+    "rollout_lines": [
+      864,
+      928,
+      1173,
+      1351,
+      2516
+    ],
+    "source_role": "user",
+    "generalized_rule": "以比较轴组织递进RW，充分引用但不凑数量",
+    "exception": "前作已经覆盖时需要改变定位而非措辞"
+  },
+  {
+    "skill": "paper-related-work",
+    "lesson": "回扣本文应自然，格式按模板",
+    "source_thread": "01a16cbd-4166-7622-a8bd-7ff7fa6a5fbe",
+    "rollout_lines": [
+      807,
+      823,
+      897,
+      1344
+    ],
+    "source_role": "user",
+    "generalized_rule": "回扣本文应自然，格式按模板",
+    "exception": "不把行内标题或特定限定作为全局规则"
+  },
+  {
+    "skill": "paper-experiments-writing",
+    "lesson": "结果章节围绕研究问题读写，图表先确认分母",
+    "source_thread": "01a148ed-74db-7b33-a130-a2c168863462",
+    "rollout_lines": [
+      10,
+      83,
+      139
+    ],
+    "source_role": "user",
+    "generalized_rule": "结果章节围绕研究问题读写，图表先确认分母",
+    "exception": "不强制所有论文用固定六节"
+  },
+  {
+    "skill": "paper-experiments-writing",
+    "lesson": "相反结果、图表冲突和公平条件进入对应结果解释",
+    "source_thread": "01a18851-f25f-7533-a231-8c040b182b3d",
+    "rollout_lines": [
+      139
+    ],
+    "source_role": "assistant",
+    "generalized_rule": "相反结果、图表冲突和公平条件进入对应结果解释",
+    "exception": "不将历史审稿问题直接赋给现版本"
+  },
+  {
+    "skill": "paper-discussion",
+    "lesson": "讨论直接解释发现及意义，避免重复防御性限定",
+    "source_thread": "01a16cbd-4166-7622-a8bd-7ff7fa6a5fbe",
+    "rollout_lines": [
+      807,
+      823,
+      873,
+      897
+    ],
+    "source_role": "user",
+    "generalized_rule": "讨论直接解释发现及意义，避免重复防御性限定",
+    "exception": "保留改变结论强度的必要条件"
+  },
+  {
+    "skill": "paper-discussion",
+    "lesson": "过程指标、最终任务和机制解释分别论证",
+    "source_thread": "01a18851-f25f-7533-a231-8c040b182b3d",
+    "rollout_lines": [
+      139
+    ],
+    "source_role": "assistant",
+    "generalized_rule": "过程指标、最终任务和机制解释分别论证",
+    "exception": "历史审查需重新核对目标版本"
+  },
+  {
+    "skill": "paper-conclusion",
+    "lesson": "结论交付独立成稿并重建具体主张，避免防御词堆叠",
+    "source_thread": "01a16cbd-4166-7622-a8bd-7ff7fa6a5fbe",
+    "rollout_lines": [
+      253,
+      823,
+      873,
+      897
+    ],
+    "source_role": "user",
+    "generalized_rule": "结论交付独立成稿并重建具体主张，避免防御词堆叠",
+    "exception": "不取消必要证据边界，不扩大授权章节"
+  },
+  {
+    "skill": "paper-conclusion",
+    "lesson": "结论不从局部行为改善跳到普遍任务保证",
+    "source_thread": "01a18851-f25f-7533-a231-8c040b182b3d",
+    "rollout_lines": [
+      139
+    ],
+    "source_role": "assistant",
+    "generalized_rule": "结论不从局部行为改善跳到普遍任务保证",
+    "exception": "旧稿意见仅为待核案例"
+  },
+  {
+    "skill": "paper-language-revision",
+    "lesson": "语言直接准确，精修表达同时服从具体排版模板",
+    "source_thread": "01a16cbd-4166-7622-a8bd-7ff7fa6a5fbe",
+    "rollout_lines": [
+      807,
+      823,
+      873,
+      897,
+      1247,
+      1344
+    ],
+    "source_role": "user",
+    "generalized_rule": "语言直接准确，精修表达同时服从具体排版模板",
+    "exception": "不因反防御而扩大事实或固定标题换行"
+  },
+  {
+    "skill": "paper-language-revision",
+    "lesson": "逻辑连续且按受众拆解长段",
+    "source_thread": "01a1102f-b413-7923-806e-620eacec295d",
+    "rollout_lines": [
+      596,
+      964
+    ],
+    "source_role": "user",
+    "generalized_rule": "逻辑连续且按受众拆解长段",
+    "exception": "科研正文不机械转成初学者课堂语气"
+  },
+  {
+    "skill": "research-literature-mapping",
+    "lesson": "先核对技术覆盖，再按阶段提供少量近期与必要基础论文",
+    "source_thread": "01a13302-af58-77c1-8167-525d3cced9e5",
+    "rollout_lines": [
+      10,
+      56,
+      130,
+      182,
+      196,
+      210,
+      277,
+      367
+    ],
+    "source_role": "user",
+    "generalized_rule": "先核对技术覆盖，再按阶段提供少量近期与必要基础论文",
+    "exception": "不固定每类篇数；窄字段任务不扩成书单"
+  },
+  {
+    "skill": "research-paper-reading",
+    "lesson": "多篇分别完整解读并按要求逐篇独立交付",
+    "source_thread": "01a110d3-715e-7572-9656-40d72042a015",
+    "rollout_lines": [
+      10,
+      447
+    ],
+    "source_role": "user",
+    "generalized_rule": "多篇分别完整解读并按要求逐篇独立交付",
+    "exception": "具体文件格式服从本轮要求"
+  },
+  {
+    "skill": "research-paper-reading",
+    "lesson": "课程整理保留链接、图表与初学者过渡",
+    "source_thread": "01a1102f-b413-7923-806e-620eacec295d",
+    "rollout_lines": [
+      10,
+      406,
+      422,
+      596,
+      964
+    ],
+    "source_role": "user",
+    "generalized_rule": "课程整理保留链接、图表与初学者过渡",
+    "exception": "不固定Lecture命名或段落长度"
+  },
+  {
+    "skill": "research-paper-reading",
+    "lesson": "按指定版本重新理解并以符合机制的例子讲解",
+    "source_thread": "01a12b42-9ef3-7f83-99e2-e27a634b900a",
+    "rollout_lines": [
+      3080,
+      3111
+    ],
+    "source_role": "user",
+    "generalized_rule": "按指定版本重新理解并以符合机制的例子讲解",
+    "exception": "故事不能替代专业细节或原文"
+  },
+  {
+    "skill": "research-citation-audit",
+    "lesson": "分别记录实际来源、核查层级和访问阻断；版本年份逐字段核对",
+    "source_thread": "01a16cc1-0fd9-7553-bff0-ba9e59f34656",
+    "rollout_lines": [
+      263
+    ],
+    "source_role": "assistant",
+    "generalized_rule": "分别记录实际来源、核查层级和访问阻断；版本年份逐字段核对",
+    "exception": "辅助来源不能冒称Scholar核验，历史访问不是当前访问"
+  },
+  {
+    "skill": "research-citation-audit",
+    "lesson": "在论点位置补真实支持的引用，利用已有文献但不凑数量",
+    "source_thread": "01a14a3c-a535-7a41-8e63-05f05514dde1",
+    "rollout_lines": [
+      1351,
+      2516
+    ],
+    "source_role": "user",
+    "generalized_rule": "在论点位置补真实支持的引用，利用已有文献但不凑数量",
+    "exception": "历史书库规模不是通用引用配额"
+  },
+  {
+    "skill": "research-framework-design",
+    "lesson": "机制清晰优先于文字搬运",
+    "source_thread": "01a15e1a-bf87-73a1-a5a8-327ce2eca0d5",
+    "rollout_lines": [
+      259,
+      465,
+      548,
+      633,
+      776,
+      900
+    ],
+    "source_role": "user",
+    "history": "用户多次否定文字堆框、过度抽象和缺乏学术机制的图，并要求先调研再给具体方案。",
+    "generalized_rule": "用语义依赖和样本路径确定图内容，再减少重复文字；调研比较信息组织。",
+    "exception": "不固定四列、图标数量、箭头颜色或某一论文风格。"
+  },
+  {
+    "skill": "research-framework-design",
+    "lesson": "视觉规格必须能实施",
+    "source_thread": "01a1725d-a043-7830-b0e0-b96a61cf4178",
+    "rollout_lines": [
+      1054,
+      3578
+    ],
+    "source_role": "user",
+    "history": "批准方案明确线宽、箭头、曲线、间距与缩印字号；后续要求图标直观并改善拥挤。",
+    "generalized_rule": "将视觉意见转为与成品尺寸相符的参数和几何关系。",
+    "exception": "旧2.25pt、180mm和历史配色仅是当时规格。"
+  },
+  {
+    "skill": "research-editable-figure",
+    "lesson": "内容讨论与写入权限是不同对象",
+    "source_thread": "01a1725d-a043-7830-b0e0-b96a61cf4178",
+    "rollout_lines": [
+      1280,
+      1494,
+      1891,
+      2626
+    ],
+    "source_role": "user",
+    "history": "用户先保护第五页并要求复制追加；中途讨论优化第五页，随后明确纠正误改并要求恢复、把更改存后面。",
+    "generalized_rule": "持续记录来源、写入和保护对象；不从讨论页内容推断覆盖许可。",
+    "exception": "不把第五页永久设为所有文件受保护页；本轮明确新指令优先。"
+  },
+  {
+    "skill": "research-editable-figure",
+    "lesson": "实际物理尺寸与编辑性验收",
+    "source_thread": "01a1725d-a043-7830-b0e0-b96a61cf4178",
+    "rollout_lines": [
+      1054,
+      2901,
+      3578
+    ],
+    "source_role": "user",
+    "history": "要求原生可编辑对象、真实连线、缩印可读性；另有独立PDF任务，PPT不动。",
+    "generalized_rule": "验证格式、对象、渲染和交付身份，并分别处理PPT与PDF。",
+    "exception": "180×100mm只适用于历史单页PDF，不是所有论文图默认。"
+  },
+  {
+    "skill": "research-result-visualization",
+    "lesson": "热图分母先于求和",
+    "source_thread": "01a148ed-74db-7b33-a130-a2c168863462",
+    "rollout_lines": [
+      83,
+      139
+    ],
+    "source_role": "user",
+    "history": "用户要求逐图解释，并纠正某热图每行和为1。",
+    "generalized_rule": "先核对条件总体与归一化，再检查图内约束，图注保留分母。",
+    "exception": "另一图若为全局互斥分区，仍需检查全格合计；不能用这次纠正覆盖所有版本。"
+  },
+  {
+    "skill": "research-result-visualization",
+    "lesson": "图表冲突不能靠改画消除",
+    "source_thread": "01a18851-f25f-7533-a231-8c040b182b3d",
+    "rollout_lines": [
+      139
+    ],
+    "source_role": "assistant",
+    "history": "历史审稿指出指定PDF中图表同条件数值冲突及某四格合计异常，提出回溯原始日志。",
+    "generalized_rule": "绘图数据从可追溯来源统一生成；区分算术、稿件一致、原日志与复现。",
+    "exception": "这是特定历史PDF的审查结论，不意味着新论文同名图也有错误。"
+  },
+  {
+    "skill": "paper-adversarial-review",
+    "lesson": "评价必须有决定性证据",
+    "source_thread": "01a18851-f25f-7533-a231-8c040b182b3d",
+    "rollout_lines": [
+      139
+    ],
+    "source_role": "assistant",
+    "history": "对指定18页PDF给出分优先级的大修意见，并区分数据冲突、理论解释、部署路径和补充对照。",
+    "generalized_rule": "从关键主张回查具体图表公式，区分可改文字与需要新证据的事项。",
+    "exception": "不能把历史大修结论当所有新稿仍然存在的缺陷，评价也不自动授权改稿。"
+  },
+  {
+    "skill": "paper-adversarial-review",
+    "lesson": "审查不应把正文变成答辩清单",
+    "source_thread": "01a16cbd-4166-7622-a8bd-7ff7fa6a5fbe",
+    "rollout_lines": [
+      807,
+      823,
+      873,
+      897
+    ],
+    "source_role": "user",
+    "history": "用户连续否定过量防御说明并要求参考反馈版直接写。",
+    "generalized_rule": "在核查记录中详述证据边界，在正文中用准确直接的科学叙述。",
+    "exception": "删防御措辞不代表可以扩大事实、因果或泛化主张。"
+  },
+  {
+    "skill": "paper-feedback-revision",
+    "lesson": "已采纳计划约束改稿范围",
+    "source_thread": "01a16cbd-4166-7622-a8bd-7ff7fa6a5fbe",
+    "rollout_lines": [
+      253
+    ],
+    "source_role": "user",
+    "history": "采纳四个独立章节的修订计划，明确不重写方法和实验。",
+    "generalized_rule": "区分为理解而读与实际写入范围，必要依赖在授权边界内处理。",
+    "exception": "以后用户明确扩大范围时按新范围执行，不将四章固化为所有修订限制。"
+  },
+  {
+    "skill": "paper-feedback-revision",
+    "lesson": "连续纠正应改变写法而非重复辩护",
+    "source_thread": "01a16cbd-4166-7622-a8bd-7ff7fa6a5fbe",
+    "rollout_lines": [
+      807,
+      823,
+      873,
+      897
+    ],
+    "source_role": "user",
+    "history": "连续否定过量防御性表述，要求参考反馈版直接写。",
+    "generalized_rule": "保留科学准确性，将审校说明从正文抽出，直接重建论证段落。",
+    "exception": "风格修正不能替代必要的实验证据。"
+  },
+  {
+    "skill": "paper-cover-letter",
+    "lesson": "保持用户要求的内容与写入对象",
+    "source_thread": "01a1913c-967f-7122-b07e-39be63dfaa9f",
+    "rollout_lines": [
+      546,
+      1034,
+      1129
+    ],
+    "source_role": "user",
+    "history": "要求详细投稿信及五篇相关作品，强调只修改投稿信，后要求恢复五篇作品与比较表。",
+    "generalized_rule": "先满足明确材料和范围要求，再按期刊规则组织信件，不以惯例覆盖用户选择。",
+    "exception": "五篇与比较表是该次要求，不是投稿信通用格式。"
+  },
+  {
+    "skill": "paper-cover-letter",
+    "lesson": "代码与数据承诺分别核对",
+    "source_thread": "01a1913c-967f-7122-b07e-39be63dfaa9f",
+    "rollout_lines": [
+      1269,
+      1319
+    ],
+    "source_role": "user",
+    "history": "代码在发表后开放；数据选择Yes，不能由引用公开数据集推断所有代码和衍生资产公开。",
+    "generalized_rule": "对每类资产写状态、范围与时间，核对信件和投稿表单的一致性。",
+    "exception": "新论文必须重新取得实际状态，不继承本项目声明。"
+  },
+  {
+    "skill": "paper-submission-consistency",
+    "lesson": "角色的确认状态会随明确决定更新",
+    "source_thread": "01a1913c-967f-7122-b07e-39be63dfaa9f",
+    "rollout_lines": [
+      52,
+      70,
+      155
+    ],
+    "source_role": "user",
+    "history": "提醒作者资料此前已给；先说CRediT是示例，后明确按示例分配。",
+    "generalized_rule": "先检索已有资料，按角色字段保留示例和确认的区别，并采纳后续明确决定。",
+    "exception": "不能将该历史的姓名、角色用于另一论文。"
+  },
+  {
+    "skill": "paper-submission-consistency",
+    "lesson": "表单选项必须连同原题解释",
+    "source_thread": "01a1913c-967f-7122-b07e-39be63dfaa9f",
+    "rollout_lines": [
+      1269,
+      1319
+    ],
+    "source_role": "user",
+    "history": "分别确认代码发表后开放与数据Yes，要求不要混为一谈。",
+    "generalized_rule": "依据原题、资产类别和真实状态对齐跨材料承诺。",
+    "exception": "不能把数据Yes升级为全部资产公开或匿名可下载。"
+  },
+  {
+    "skill": "paper-production-layout",
+    "lesson": "格式问题要按模板语义处理",
+    "source_thread": "01a16cbd-4166-7622-a8bd-7ff7fa6a5fbe",
+    "rollout_lines": [
+      1344
+    ],
+    "source_role": "user",
+    "history": "询问正文中run-in paragraph标题的格式。",
+    "generalized_rule": "先识别标题层级和模板命令，再修局部呈现，避免手工格式破坏结构。",
+    "exception": "历史的一种标题呈现不是所有期刊统一规则。"
+  },
+  {
+    "skill": "paper-production-layout",
+    "lesson": "尺寸和输出类型来自具体任务",
+    "source_thread": "01a1725d-a043-7830-b0e0-b96a61cf4178",
+    "rollout_lines": [
+      2901
+    ],
+    "source_role": "user",
+    "history": "该次要求180×100mm、只交PDF的特定框架图任务。",
+    "generalized_rule": "源图的物理尺寸、导出类型和正文可读性按当前载体核对。",
+    "exception": "不能将180×100mm或PDF-only扩展为所有论文图和源包的要求。"
+  },
+  {
+    "skill": "research-question-discovery",
+    "lesson": "把近邻碰撞转成问题去留，而不是补几篇引用",
+    "source_thread": "01a12613-7448-76c2-911c-00665cba18ee",
+    "rollout_lines": [
+      269,
+      460
+    ],
+    "source_role": "assistant",
+    "source_kind": "historical_child_assistant_audit_not_human_confirmation_or_current_reproduction",
+    "history": "第一轮发现SKILL0已有rise-then-fall叙事，CoBRA已有在线边际比较；第二轮又发现MED直接研究训练检查点间的价值漂移及gain/harm分解，旧的“首次讨论动态价值”被进一步挤压。审查留下固定外部干预、成本窗口、重开等候选区别。",
+    "generalized_rule": "问题卡应记录每次新增近邻使哪项价值理由失效。将“这现象首次出现”“同一现象能否被某干预改变”“改变是否有决策收益”作为不同候选问题，再判断剩余差异值不值得投入。",
+    "exception": "历史近邻判断对应当时查阅版本，不构成当前查新裁决；“重开”等只是待验证候选，不保证新颖、有效或值得做。",
+    "reference_file": "research-question-discovery/references/additional-history.md"
+  },
+  {
+    "skill": "research-question-discovery",
+    "lesson": "先问最小验证能消除什么风险，再决定是否大规模投入",
+    "source_thread": "01a12613-a8fb-74d3-be95-821802cd26e1",
+    "rollout_lines": [
+      113
+    ],
+    "source_role": "assistant",
+    "source_kind": "historical_child_assistant_audit_not_human_confirmation_or_current_reproduction",
+    "history": "叙事实验审查估算旧草稿每模型、每实验臂、五种子的探测约216万次生成，还没计其他成本，并要求先pilot。更深的问题是，主分离臂只监督两能力、用RL训练router，尚未检验所声称的端到端Agent RL。",
+    "generalized_rule": "可行性排序不仅看能否支付算力，还看低成本试验是否真能否定中心问题。优先排除“关键变量测不到”“拟议验证检验错了系统”“近邻已回答”等会使整题失效的风险；不能用便宜但无关的试验为大投入背书。",
+    "exception": "216万是历史草稿估算，不是推荐预算或本轮计费结果。停止阈值需依据新研究的效应、测量误差、资源和价值共同制定。",
+    "reference_file": "research-question-discovery/references/additional-history.md"
+  },
+  {
+    "skill": "research-novelty-positioning",
+    "lesson": "按现象、比较状态与决策更新拆开碰撞",
+    "source_thread": "01a12613-7448-76c2-911c-00665cba18ee",
+    "rollout_lines": [
+      269,
+      460
+    ],
+    "source_role": "assistant",
+    "source_kind": "historical_child_assistant_audit_not_human_confirmation_or_current_reproduction",
+    "history": "旧审查并非只有一篇“相似工作”：SKILL0占据helpfulness先升后降，CoBRA同题双分支更新Branch Margin，CounterCredit在固定pre-call state比较立即回答/真实crop/随机crop；第二轮MED又占据检查点间漂移与gain/harm。",
+    "generalized_rule": "同一贡献句可能同时被多篇工作拆解覆盖。差距表至少要能区分研究现象、干预起点/可见信息、比较单位、是否更新决策及验证结果；随后重写贡献句，而非只判“方法名字不同”。",
+    "exception": "这些是历史助手对指定版本的核查结果，本轮未重读近邻全文；新任务须重核原文、更新版本和真实实现，不能直接套该判决。",
+    "reference_file": "research-novelty-positioning/references/additional-history.md"
+  },
+  {
+    "skill": "research-novelty-positioning",
+    "lesson": "设定差异必须改变识别或决策，不能仅换术语",
+    "source_thread": "01a12613-7448-76c2-911c-00665cba18ee",
+    "rollout_lines": [
+      460
+    ],
+    "source_role": "assistant",
+    "source_kind": "historical_child_assistant_audit_not_human_confirmation_or_current_reproduction",
+    "history": "第二轮保留MED的tool-available与forced-call区别，并同时指出它未提出新RL算法、未分析成本窗口或重开；这把“已覆盖什么”和“尚未验证什么”放在同一比较中。",
+    "generalized_rule": "发现协议不同后，说明该不同改变哪一个目标量、选择机制或可检验预测；差异存在本身不等于创新成立，未做某事也不等于该方向必然值得研究。",
+    "exception": "以当前可验证差异定位，不把历史未覆盖项当永久空白；设定差异与新算法贡献可分别成立或不成立。",
+    "reference_file": "research-novelty-positioning/references/additional-history.md"
+  },
+  {
+    "skill": "research-hypothesis-formulation",
+    "lesson": "让预测有机会脱离定义而失败",
+    "source_thread": "01a12613-a8fb-74d3-be95-821802cd26e1",
+    "rollout_lines": [
+      113
+    ],
+    "source_role": "assistant",
+    "source_kind": "historical_child_assistant_audit_not_human_confirmation_or_current_reproduction",
+    "history": "历史审查指出：同源计数导出的交叉点和峰值，不自动构成独立预测证据；建议留出验证子集。",
+    "generalized_rule": "写假设时标明预测是定义恒等、样本内拟合、跨样本预测还是干预结果。若同一批量既构造分解又确定峰，重复画出关系只检验计算一致性。需要检验新预测时，让它面对未用于构造的样本、条件或干预；若研究本就只做描述，收窄主张即可。",
+    "exception": "留出数据不自动消除混杂或证明机制；预测关系、因果结构和算法用途须分开。历史建议未证明已经实际留出并运行。",
+    "reference_file": "research-hypothesis-formulation/references/additional-history.md"
+  },
+  {
+    "skill": "research-hypothesis-formulation",
+    "lesson": "把均值闭合与机制假设分成不同命题",
+    "source_thread": "01a12613-1dfd-7d90-871d-54e09a6e3807",
+    "rollout_lines": [
+      110
+    ],
+    "source_role": "assistant",
+    "source_kind": "historical_child_assistant_audit_not_human_confirmation_or_current_reproduction",
+    "history": "理论审查指出零残差只能支持均值关系，不能证明潜在分支机制或条件独立性；同时建议先估直接a-u，再讨论结构分解。",
+    "generalized_rule": "将“某分解拟合观察均值”“潜变量可识别”“条件独立成立”“干预后预测仍成立”拆成不同假设。为后面几项指定新增可观察限制或干预，否则把它们保留为建模假设。",
+    "exception": "a/u是旧研究记号，不要求新课题使用；低残差可以有描述价值，不能因不识别就把所有拟合判为无用。",
+    "reference_file": "research-hypothesis-formulation/references/additional-history.md"
+  },
+  {
+    "skill": "research-math-audit",
+    "lesson": "吸收乘性因子时检查完整表达式",
+    "source_thread": "01a12613-1dfd-7d90-871d-54e09a6e3807",
+    "rollout_lines": [
+      110
+    ],
+    "source_role": "assistant",
+    "source_kind": "historical_child_assistant_audit_not_human_confirmation_or_current_reproduction",
+    "history": "旧草稿将r写成r-bar乘phi后只处理其中部分项；审查要求g与nu同时变为phi乘g、phi乘nu，而不是只吸收有利支路。",
+    "generalized_rule": "重参数化审查先展开完整等式，再对每个共享因子出现处同时替换；随后重新检查新量的取值范围、导数及单调性。代数等价不保证原假设在新参数上仍成立。",
+    "exception": "这是对当时特定表达式的审查，不应反推所有模型的可靠性均按乘法进入；当前任务必须从当前原式推导，本轮未复现旧反例文件。",
+    "reference_file": "research-math-audit/references/additional-history.md"
+  },
+  {
+    "skill": "research-math-audit",
+    "lesson": "单峰净增益与一个有效窗口是两个结论",
+    "source_thread": "01a12613-1dfd-7d90-871d-54e09a6e3807",
+    "rollout_lines": [
+      110
+    ],
+    "source_role": "assistant",
+    "source_kind": "historical_child_assistant_audit_not_human_confirmation_or_current_reproduction",
+    "history": "历史审查既否定局部nu导数为零就推出全局单峰，也指出单峰增益与递增惩罚可能在峰前反复交叉。",
+    "generalized_rule": "对“只需一个阈值窗口”的结论直接审查超水平集是否连通，而不只审查收益曲线峰数。F和成本C各自单调或有单峰，未必约束F-C的零点数；要找真正充分条件或构造交叉反例。",
+    "exception": "上述构造是反例搜索方法，不是本文已经给出的新定理；充分条件需逐项证明，离散网格未见额外窗口也不能证明连续域不存在。",
+    "reference_file": "research-math-audit/references/additional-history.md"
+  },
+  {
+    "skill": "research-measurement-design",
+    "lesson": "随机分支的耦合会改变“由对变错”率",
+    "source_thread": "01a12613-1dfd-7d90-871d-54e09a6e3807",
+    "rollout_lines": [
+      110
+    ],
+    "source_role": "assistant",
+    "source_kind": "historical_child_assistant_audit_not_human_confirmation_or_current_reproduction",
+    "history": "理论审查指出随机配对的对变错率依赖采样耦合，最终答对也不能自动标记为conversion；建议优先报告可直接估计的a-u。",
+    "generalized_rule": "在测量协议中显式写两分支如何共用题目、随机种子、状态与后续采样。各臂边际正确率的差，与潜在个体转移比例不是同一个目标量；相同边际分布可对应不同配对转移。",
+    "exception": "自拟50%算例是识别示范，不是历史数据。明确配对有价值，但仅有配对设计并不自动得到因果个体必要性；固定状态/分支干预需与研究问题一致。",
+    "reference_file": "research-measurement-design/references/additional-history.md"
+  },
+  {
+    "skill": "research-measurement-design",
+    "lesson": "把筛选后结果还原到它实际覆盖的总体",
+    "source_thread": "01a110d5-2680-7821-87f2-c319cc24b95c",
+    "rollout_lines": [
+      227,
+      485
+    ],
+    "source_role": "assistant",
+    "source_kind": "historical_child_assistant_audit_not_human_confirmation_or_current_reproduction",
+    "history": "CoBRA审查把固定池/特化专家分区与总体比例分开：双错未解决题不应统称路由边缘；标签定义的过度调用率不证明每个被抑制调用都无益。Toolformer的未调用子集与全体比较，也不能给同题边际收益。",
+    "generalized_rule": "记录进入统计的选择规则、标签产生模型与实际目标模型。子集比全体容易、标签上的行为改善、全体任务收益是不同量；要回答边际收益，需要相同单位上的相称比较。",
+    "exception": "上述属于历史助手对指定Toolformer/CoBRA版本的审查，不是本轮重读原PDF。新研究应重查筛选规则和模型版本；不禁止描述选择后总体，只须说清总体。",
+    "reference_file": "research-measurement-design/references/additional-history.md"
+  },
+  {
+    "skill": "research-experiment-design",
+    "lesson": "测量配额和练习配额需要不同实验臂",
+    "source_thread": "01a12613-a8fb-74d3-be95-821802cd26e1",
+    "rollout_lines": [
+      113
+    ],
+    "source_role": "assistant",
+    "source_kind": "historical_child_assistant_audit_not_human_confirmation_or_current_reproduction",
+    "history": "旧叙事实验审查要求分别讨论测量配额、练习配额、即时调用收益和长期学习价值；指出分离臂监督训练两种能力、RL只训练router，不能称已验证端到端Agent RL，并要求最优单次撤除基线。",
+    "generalized_rule": "对每个预算说明它用于估计、训练还是部署。在实验矩阵中分别测试估计更准、路由更好和训练后策略更好，明示实际更新参数。动态课程若声称优于永久关闭，要给合适的单次撤除比较，而非只比永远开启。",
+    "exception": "最优单次撤除若利用测试oracle，会提供不同信息，应标记为oracle参考或在开发集选择，不伪称公平可部署基线。旧审查建议不代表这些实验已运行。",
+    "reference_file": "research-experiment-design/references/additional-history.md"
+  },
+  {
+    "skill": "research-experiment-design",
+    "lesson": "大实验前的pilot要产生可继续或停止的证据",
+    "source_thread": "01a12613-a8fb-74d3-be95-821802cd26e1",
+    "rollout_lines": [
+      113
+    ],
+    "source_role": "assistant",
+    "source_kind": "historical_child_assistant_audit_not_human_confirmation_or_current_reproduction",
+    "history": "审查估计旧方案每模型每arm五种子仅探测就约216万次生成，因此先pilot，而非直接扩大矩阵。",
+    "generalized_rule": "pilot至少回答协议是否可用、所需cell是否有足够覆盖、观察效应和不确定性是否可区分关键解释、全量成本由什么主导。资源账分开探测、训练、对照、重试和最终测试；减少规模时优先减少次要轴，保留识别所需的强对照。",
+    "exception": "本轮没有验证216万预算、运行pilot或制定适用于所有研究的阈值；样本规模和停止条件应从具体比较、依赖与成本推导。",
+    "reference_file": "research-experiment-design/references/additional-history.md"
+  },
+  {
+    "skill": "research-literature-mapping",
+    "lesson": "将现象线、比较单位线与训练决策线连起来",
+    "source_thread": "01a12613-7448-76c2-911c-00665cba18ee",
+    "rollout_lines": [
+      269,
+      460
+    ],
+    "source_role": "assistant",
+    "source_kind": "historical_child_assistant_audit_not_human_confirmation_or_current_reproduction",
+    "history": "历史第一轮从SKILL0的helpfulness动态、CoBRA在线margin与CounterCredit固定pre-call比较建立关系；第二轮加入MED检查点漂移，迫使研究问题进一步缩窄，并明确停止扩展检索。",
+    "generalized_rule": "地图按能回答的问题连边，而非只按算法名分文件夹。把“随训练变化的现象”“同题/固定状态的分支比较”“是否在线更新决策”作为可交叉检索线，查其交集后再安排阅读顺序。发现高相似工作时更新问题地图，而不是无限补泛相关工作。",
+    "exception": "本参考不提供当前检索完成证明，也不裁决当前新颖性；历史论文名仅说明检索结构，版本、发表状态与全文需在新任务重核。停止扩搜不等于停止必要的直接近邻核验。",
+    "reference_file": "research-literature-mapping/references/additional-history.md"
+  },
+  {
+    "skill": "research-paper-reading",
+    "lesson": "用边界算例检查讲解是否保持原公式语义",
+    "source_thread": "01a110d4-f22b-7ac1-ae83-67cd9b0c9c0d",
+    "rollout_lines": [
+      371,
+      469
+    ],
+    "source_role": "assistant",
+    "source_kind": "historical_child_assistant_audit_not_human_confirmation_or_current_reproduction",
+    "history": "交叉审查区分argmin求轨迹与min求成本；指出OTC的n更新/评分顺序会影响零调用轨迹奖励。CoBRA例子在lambda=epsilon=0.10恰好等门槛，严格不等号不入组；自编式号也曾错当原文式号。",
+    "generalized_rule": "讲完公式要至少走通一个会改变分支或量类型的边界：等于门槛、零次数、空集合/无正确轨迹等。给讲解公式编号时保留与原文编号映射；原文未说清顺序，就标影响与缺项，不擅补实现。",
+    "exception": "OTC/CoBRA结论是历史助手对当时PDF的审查，本轮未重跑其实现。边界数量随方法而定，不要求每篇固定若干算例，也不因规范含糊直接断言作者代码错误。",
+    "reference_file": "research-paper-reading/references/additional-history.md"
+  },
+  {
+    "skill": "research-paper-reading",
+    "lesson": "采样中的最好结果不是已知真实最优",
+    "source_thread": "01a110d5-0b94-7142-b997-fab922710c6e",
+    "rollout_lines": [
+      135,
+      270
+    ],
+    "source_role": "assistant",
+    "source_kind": "historical_child_assistant_audit_not_human_confirmation_or_current_reproduction",
+    "history": "OTC-GRPO的目标调用数来自已采样正确轨迹中的最少调用数，不是预知oracle；OTC-PPO则是调用数单调降奖，不能以一个机制概括两种变体。",
+    "generalized_rule": "在符号表标明量来自已观察样本、运行中估计、理论定义还是oracle。检查无正确轨迹时如何定义和更新；解释变体时逐个走数据来源与奖励，不凭共同名字合并。",
+    "exception": "这是精读中的估计语义，不表示采样目标没有价值；可靠程度取决于覆盖和协议，历史审查不是当前复现。",
+    "reference_file": "research-paper-reading/references/additional-history.md"
+  },
+  {
+    "skill": "research-paper-reading",
+    "lesson": "重复的提取文字可能对应不同动画状态",
+    "source_thread": "01a11032-52d4-7ab0-951c-a14e7e232ab9",
+    "rollout_lines": [
+      94,
+      147,
+      352
+    ],
+    "source_role": "assistant",
+    "source_kind": "historical_child_assistant_audit_not_human_confirmation_or_current_reproduction",
+    "history": "课程子任务发现图片页无可提取文字，Lecture1第80–86页文字高度重复；随后实际看画面，补出了BPE逐步合并以及日程、评分、时间线、内存层级等内容。",
+    "generalized_rule": "课程覆盖检查不能只用提取文本去重。重复页若属于动画或渐进构图，比较相邻帧中对象、颜色、连线与数字变化，归纳每一步的状态转换；图片页按实际图义决定是否讲解。",
+    "exception": "历史51/86页等为具体课程版本；动画页数与文件名不是通用要求。若只能获得静态PDF，说明看到了哪些帧，不能声称恢复未导出的动画或演讲口述。",
+    "reference_file": "research-paper-reading/references/additional-history.md"
+  }
+]

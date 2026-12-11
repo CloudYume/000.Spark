@@ -1,0 +1,4 @@
+interface:
+  display_name: "学术语言与段落精修"
+  short_description: "在保持技术含义与证据强度的前提下精修论文逻辑、句子和自然表达"
+  default_prompt: "使用 $paper-language-revision，精修我提供的学术文本，保持技术事实与证据强度，直接交付修订成稿。"

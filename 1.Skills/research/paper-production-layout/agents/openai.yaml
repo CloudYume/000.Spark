@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文排版与成品验收"
+  short_description: "修订论文源文件并编译渲染，核对浮动体、公式、引用和分页，交付可重建的最终稿件"
+  default_prompt: "使用 $paper-production-layout，根据当前材料完成论文排版与成品验收，交付可审阅的实际结果。"

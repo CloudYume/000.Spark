@@ -1,0 +1,333 @@
+{
+  "schema_version": 2,
+  "edition": "2026-12-07",
+  "language": "zh-CN",
+  "invocation_policy": "on-task-auto-load (no preloading, no global sync; auto-load matching skills and companion Spark references/kits on-task without confirmation)",
+  "stages": [
+    {
+      "id": "idea",
+      "title": "选题与假设（Idea）",
+      "count": 3,
+      "companion_assets": []
+    },
+    {
+      "id": "experiment",
+      "title": "实验、诊断与统计（Experiment）",
+      "count": 8,
+      "companion_assets": []
+    },
+    {
+      "id": "writing",
+      "title": "文献、方法与论文写作（Writing）",
+      "count": 16,
+      "subgroups": ["literature", "method", "manuscript"],
+      "companion_assets": [
+        "3.References/1021-paper-writing-guide.pptx",
+        "3.References/courses/README.md"
+      ]
+    },
+    {
+      "id": "figures",
+      "title": "科研作图与可视化（Figures）",
+      "count": 3,
+      "companion_assets": [
+        "3.References/academic-figure-spec.md",
+        "1.Skills/general/bitmap-to-svg/SKILL.md"
+      ]
+    },
+    {
+      "id": "submission",
+      "title": "内审、排版与投稿（Submission）",
+      "count": 5,
+      "companion_assets": [
+        "4.Kits/templates/elsevier-cas",
+        "4.Kits/templates/elsevier-elsarticle",
+        "4.Kits/templates/cvpr"
+      ]
+    },
+    {
+      "id": "rebuttal",
+      "title": "反馈修订与外审返修（Rebuttal）",
+      "count": 2,
+      "companion_assets": []
+    }
+  ],
+  "skills": [
+    {
+      "name": "research-question-discovery",
+      "title": "研究问题发现",
+      "stage": "idea",
+      "category": "Idea",
+      "path": "research-question-discovery"
+    },
+    {
+      "name": "research-novelty-positioning",
+      "title": "创新核查与定位",
+      "stage": "idea",
+      "category": "Idea",
+      "path": "research-novelty-positioning"
+    },
+    {
+      "name": "research-hypothesis-formulation",
+      "title": "研究假设与形式化",
+      "stage": "idea",
+      "category": "Idea",
+      "path": "research-hypothesis-formulation"
+    },
+    {
+      "name": "research-measurement-design",
+      "title": "测量与识别协议",
+      "stage": "experiment",
+      "category": "Experiment",
+      "path": "research-measurement-design"
+    },
+    {
+      "name": "research-experiment-design",
+      "title": "实验证据链设计",
+      "stage": "experiment",
+      "category": "Experiment",
+      "path": "research-experiment-design"
+    },
+    {
+      "name": "research-baseline-fairness",
+      "title": "强基线与公平比较",
+      "stage": "experiment",
+      "category": "Experiment",
+      "path": "research-baseline-fairness"
+    },
+    {
+      "name": "research-ablation-diagnostics",
+      "title": "消融与机制诊断",
+      "stage": "experiment",
+      "category": "Experiment",
+      "path": "research-ablation-diagnostics"
+    },
+    {
+      "name": "research-generalization-robustness",
+      "title": "泛化与鲁棒性评估",
+      "stage": "experiment",
+      "category": "Experiment",
+      "path": "research-generalization-robustness"
+    },
+    {
+      "name": "research-failure-analysis",
+      "title": "失败模式与反例分析",
+      "stage": "experiment",
+      "category": "Experiment",
+      "path": "research-failure-analysis"
+    },
+    {
+      "name": "research-statistical-analysis",
+      "title": "统计分析与不确定性",
+      "stage": "experiment",
+      "category": "Experiment",
+      "path": "research-statistical-analysis"
+    },
+    {
+      "name": "research-results-audit",
+      "title": "结果口径与来源核对",
+      "stage": "experiment",
+      "category": "Experiment",
+      "path": "research-results-audit"
+    },
+    {
+      "name": "research-literature-mapping",
+      "title": "文献地图与阅读路线",
+      "stage": "writing",
+      "subgroup": "literature",
+      "category": "Writing / Literature",
+      "path": "research-literature-mapping"
+    },
+    {
+      "name": "research-paper-reading",
+      "title": "论文精读与课程笔记",
+      "stage": "writing",
+      "subgroup": "literature",
+      "category": "Writing / Literature",
+      "path": "research-paper-reading"
+    },
+    {
+      "name": "research-citation-audit",
+      "title": "引用与元数据核验",
+      "stage": "writing",
+      "subgroup": "literature",
+      "category": "Writing / Literature",
+      "path": "research-citation-audit"
+    },
+    {
+      "name": "research-method-analysis",
+      "title": "方法理解与机制分析",
+      "stage": "writing",
+      "subgroup": "method",
+      "category": "Writing / Method",
+      "path": "research-method-analysis"
+    },
+    {
+      "name": "research-method-design",
+      "title": "方法机制设计",
+      "stage": "writing",
+      "subgroup": "method",
+      "category": "Writing / Method",
+      "path": "research-method-design"
+    },
+    {
+      "name": "research-math-audit",
+      "title": "数学推导与假设审查",
+      "stage": "writing",
+      "subgroup": "method",
+      "category": "Writing / Method",
+      "path": "research-math-audit"
+    },
+    {
+      "name": "research-training-inference-design",
+      "title": "训练与推理闭环",
+      "stage": "writing",
+      "subgroup": "method",
+      "category": "Writing / Method",
+      "path": "research-training-inference-design"
+    },
+    {
+      "name": "research-method-writing",
+      "title": "Methods组织与写作",
+      "stage": "writing",
+      "subgroup": "method",
+      "category": "Writing / Method",
+      "path": "research-method-writing"
+    },
+    {
+      "name": "paper-storyline",
+      "title": "论文论证主线与提纲",
+      "stage": "writing",
+      "subgroup": "manuscript",
+      "category": "Writing / Manuscript",
+      "path": "paper-storyline"
+    },
+    {
+      "name": "paper-abstract",
+      "title": "标题摘要与关键词",
+      "stage": "writing",
+      "subgroup": "manuscript",
+      "category": "Writing / Manuscript",
+      "path": "paper-abstract"
+    },
+    {
+      "name": "paper-introduction",
+      "title": "Introduction写作",
+      "stage": "writing",
+      "subgroup": "manuscript",
+      "category": "Writing / Manuscript",
+      "path": "paper-introduction"
+    },
+    {
+      "name": "paper-related-work",
+      "title": "Related Work写作",
+      "stage": "writing",
+      "subgroup": "manuscript",
+      "category": "Writing / Manuscript",
+      "path": "paper-related-work"
+    },
+    {
+      "name": "paper-experiments-writing",
+      "title": "实验章节写作",
+      "stage": "writing",
+      "subgroup": "manuscript",
+      "category": "Writing / Manuscript",
+      "path": "paper-experiments-writing"
+    },
+    {
+      "name": "paper-discussion",
+      "title": "Discussion写作",
+      "stage": "writing",
+      "subgroup": "manuscript",
+      "category": "Writing / Manuscript",
+      "path": "paper-discussion"
+    },
+    {
+      "name": "paper-conclusion",
+      "title": "Conclusion写作",
+      "stage": "writing",
+      "subgroup": "manuscript",
+      "category": "Writing / Manuscript",
+      "path": "paper-conclusion"
+    },
+    {
+      "name": "paper-language-revision",
+      "title": "学术语言与逻辑精修",
+      "stage": "writing",
+      "subgroup": "manuscript",
+      "category": "Writing / Manuscript",
+      "path": "paper-language-revision"
+    },
+    {
+      "name": "research-framework-design",
+      "title": "科研框架图构思",
+      "stage": "figures",
+      "category": "Figures",
+      "path": "research-framework-design"
+    },
+    {
+      "name": "research-editable-figure",
+      "title": "可编辑科研图制作",
+      "stage": "figures",
+      "category": "Figures",
+      "path": "research-editable-figure"
+    },
+    {
+      "name": "research-result-visualization",
+      "title": "实验结果可视化",
+      "stage": "figures",
+      "category": "Figures",
+      "path": "research-result-visualization"
+    },
+    {
+      "name": "paper-adversarial-review",
+      "title": "论文对抗审查",
+      "stage": "submission",
+      "category": "Submission",
+      "path": "paper-adversarial-review"
+    },
+    {
+      "name": "paper-cover-letter",
+      "title": "投稿信写作",
+      "stage": "submission",
+      "category": "Submission",
+      "path": "paper-cover-letter"
+    },
+    {
+      "name": "paper-submission-consistency",
+      "title": "投稿材料一致性",
+      "stage": "submission",
+      "category": "Submission",
+      "path": "paper-submission-consistency"
+    },
+    {
+      "name": "paper-production-layout",
+      "title": "论文排版与成稿检查",
+      "stage": "submission",
+      "category": "Submission",
+      "path": "paper-production-layout"
+    },
+    {
+      "name": "paper-journal-submission",
+      "title": "期刊投稿打包与系统实操",
+      "stage": "submission",
+      "category": "Submission",
+      "path": "paper-journal-submission"
+    },
+    {
+      "name": "paper-feedback-revision",
+      "title": "反馈落实与定向修订",
+      "stage": "rebuttal",
+      "category": "Rebuttal",
+      "path": "paper-feedback-revision"
+    },
+    {
+      "name": "paper-rebuttal-response",
+      "title": "外审返修与逐条回复写作",
+      "stage": "rebuttal",
+      "category": "Rebuttal",
+      "path": "paper-rebuttal-response"
+    }
+  ],
+  "project_context": null
+}

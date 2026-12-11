@@ -1,0 +1,4 @@
+interface:
+  display_name: "科研框架图构思"
+  short_description: "将方法机制转为语义边表、构图方案和可执行绘图规格，检查信息流与训练推理关系"
+  default_prompt: "使用 $research-framework-design，根据当前材料完成科研框架图构思，交付可审阅的实际结果。"

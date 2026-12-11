@@ -1,0 +1,181 @@
+{
+  "pptx": {
+    "native_shapes": 18,
+    "native_connectors": 11,
+    "pictures": 0,
+    "text_runs": 32,
+    "edges": [
+      {
+        "from": "Response advantage / action match / + answer advantage",
+        "to": "One adapter update / shared parameters / position-based losses",
+        "head": [],
+        "tail": [
+          {
+            "type": "triangle",
+            "w": "med",
+            "len": "med"
+          }
+        ]
+      },
+      {
+        "from": "Answer advantage / trajectory reward / + state statistics",
+        "to": "One adapter update / shared parameters / position-based losses",
+        "head": [],
+        "tail": [
+          {
+            "type": "triangle",
+            "w": "med",
+            "len": "med"
+          }
+        ]
+      },
+      {
+        "from": "Training state / s = q + 2z",
+        "to": "Response advantage / action match / + answer advantage",
+        "head": [],
+        "tail": [
+          {
+            "type": "triangle",
+            "w": "med",
+            "len": "med"
+          }
+        ]
+      },
+      {
+        "from": "Training state / s = q + 2z",
+        "to": "Answer advantage / trajectory reward / + state statistics",
+        "head": [],
+        "tail": [
+          {
+            "type": "triangle",
+            "w": "med",
+            "len": "med"
+          }
+        ]
+      },
+      {
+        "from": "Payload record z / (gold referenced)",
+        "to": "Training state / s = q + 2z",
+        "head": [],
+        "tail": [
+          {
+            "type": "triangle",
+            "w": "med",
+            "len": "med"
+          }
+        ]
+      },
+      {
+        "from": "Paired no-tool / outcome q",
+        "to": "Training state / s = q + 2z",
+        "head": [],
+        "tail": [
+          {
+            "type": "triangle",
+            "w": "med",
+            "len": "med"
+          }
+        ]
+      },
+      {
+        "from": "Response token / adopt / override / / re-query",
+        "to": "Continue / / final answer",
+        "head": [],
+        "tail": [
+          {
+            "type": "triangle",
+            "w": "med",
+            "len": "med"
+          }
+        ]
+      },
+      {
+        "from": "Returned / payload",
+        "to": "Response token / adopt / override / / re-query",
+        "head": [],
+        "tail": [
+          {
+            "type": "triangle",
+            "w": "med",
+            "len": "med"
+          }
+        ]
+      },
+      {
+        "from": "Tool call",
+        "to": "Returned / payload",
+        "head": [],
+        "tail": [
+          {
+            "type": "triangle",
+            "w": "med",
+            "len": "med"
+          }
+        ]
+      },
+      {
+        "from": "Policy / shared adapters",
+        "to": "Tool call",
+        "head": [],
+        "tail": [
+          {
+            "type": "triangle",
+            "w": "med",
+            "len": "med"
+          }
+        ]
+      },
+      {
+        "from": "Task / context",
+        "to": "Policy / shared adapters",
+        "head": [],
+        "tail": [
+          {
+            "type": "triangle",
+            "w": "med",
+            "len": "med"
+          }
+        ]
+      }
+    ]
+  },
+  "letter_pdf_pages": 2,
+  "letter_pages": [
+    {
+      "page": 1,
+      "size_points": [
+        595.28,
+        841.89
+      ],
+      "render_size": [
+        953,
+        1348
+      ],
+      "pixel_identical_to_delivered_preview": true,
+      "has_unresolved_placeholder": false,
+      "text_chars": 2787
+    },
+    {
+      "page": 2,
+      "size_points": [
+        595.28,
+        841.89
+      ],
+      "render_size": [
+        953,
+        1348
+      ],
+      "pixel_identical_to_delivered_preview": true,
+      "has_unresolved_placeholder": false,
+      "text_chars": 1933
+    }
+  ],
+  "checks_scope": "Independent ZIP/XML recount and PDF re-render; no PowerPoint/WPS UI drag test",
+  "final_local_recheck": {
+    "scope": "After conditional-denominator correction; independently re-rendered both PDF pages and visually rechecked updated first-page PNG",
+    "conditional_denominator_present": true,
+    "pdf_sha256": "dbbd9ab05fde11fb8e5848df10e232bded07f5d28234f3509088f249b838eed4",
+    "latex_line": "Within state $s=1$, adoption falls from",
+    "status": "resolved"
+  }
+}

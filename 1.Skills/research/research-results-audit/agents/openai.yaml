@@ -1,0 +1,4 @@
+interface:
+  display_name: "结果口径与来源核对"
+  short_description: "追溯表图到日志、筛选与聚合，核对数字、单位、分母和不同材料的冲突"
+  default_prompt: "使用 $research-results-audit 核查这份研究的表图与正文结果，并建立可追溯的冲突和修正记录。"

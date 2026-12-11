@@ -1,0 +1,150 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx,microtype}
+\usepackage{booktabs,tabularx,array}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={Cover Letter for Knowledge-Based Systems},
+  pdfauthor={YiShuo Li and ChengYuan Wang}}
+\pagestyle{plain}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{7pt}
+\setlength{\emergencystretch}{1em}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\raggedbottom
+
+% Prepared November 1, 2026. Quantitative results follow manuscript
+% Tables 3, 9, and 10. The five cited works also appear in the manuscript's
+% Related Work section; their conceptual comparison follows the letter.
+\begin{document}
+\begin{flushright}
+November 1, 2026
+\end{flushright}
+
+The Editors\\
+\textit{Knowledge-Based Systems}
+
+\textbf{Re: Submission of an original research article}
+
+Dear Editors,
+
+We submit our manuscript, \textit{Trust the Return, or Trust Yourself?
+Identifiable Payload States for Agentic Reinforcement Learning}, by YiShuo Li
+and ChengYuan Wang, for consideration in \textit{Knowledge-Based Systems}.
+The study examines how language agents learn to respond to external tool
+returns, particularly when a plausible but incorrect return conflicts with
+the agent's own knowledge.
+
+Our contribution is an explicit decision after each tool return: to adopt,
+override, or re-query the returned information. A call-level payload
+verification record and a paired rollout with tools withheld define four
+training states. A dual-channel reinforcement learning objective combines
+state-conditioned answer rewards with a focused advantage at the generated
+decision-token positions. The paired baseline avoids running a separate
+continuation for every tool call.
+
+ReAct~\cite{arxiv221003629} and Toolformer~\cite{arxiv230204761} study reasoning
+with tools and self-supervised tool use. Search-R1~\cite{jin2025searchr1} and
+ReTool~\cite{arxiv250411536} learn search and execution through outcome
+feedback, while VinePPO~\cite{arxiv241001679} refines intermediate credit using
+Monte Carlo estimates. Our focus is state-conditioned credit for responses to
+returned evidence. Table~\ref{tab:related} compares these five works cited in
+our manuscript with the present contribution.
+
+With Qwen3-8B and 30\% payload corruption, the recorded variant improves
+exact-match accuracy over standard GRPO trained on clean returns by
+\textbf{4.32 percentage points on retrieval and 11.75 points on execution}.
+Within state $s=1$, adoption falls from 78.62\% to 23.53\% on retrieval and from
+71.76\% to 21.47\% on execution; clean-input accuracy decreases by 1.40
+and 0.46 points, respectively. Training takes 21.90 hours, compared with
+19.32 hours for GRPO and 80.64 hours for the manuscript's per-call
+counterfactual variant. A proxy estimator achieves 85.03\% precision at
+79.16\% coverage in the evaluated setting.
+
+The manuscript fits the journal's interest in machine learning, knowledge
+engineering, and knowledge-based intelligent systems by studying how agents
+assess imperfect external evidence. Controlled retrieval and execution
+experiments, component ablations, and resource comparisons examine the
+relationship between response decisions and final-answer accuracy. We believe
+these findings will interest readers developing learning methods for
+tool-augmented reasoning.
+
+The source code will be made publicly available upon publication.
+
+Thank you for considering our manuscript.
+
+Sincerely,\\[3pt]
+\textbf{YiShuo Li}\\
+Corresponding author, on behalf of both authors\\
+School of Computer and Communication Engineering\\
+Northeastern University at Qinhuangdao\\
+143 Taishan Road, Qinhuangdao, Hebei 066004, China\\
+\href{mailto:202411770@stu.neuq.edu.cn}{202411770@stu.neuq.edu.cn}
+
+\newpage
+\begingroup
+\setlength{\parskip}{5pt}
+\fontsize{10}{12}\selectfont
+{\large\bfseries Related-work comparison\par}
+
+The following comparison accompanies the cover letter. All five references
+are cited in the manuscript's Related Work section.
+
+\begin{table}[h!]
+\centering
+\caption{Comparison with five related works cited in the manuscript.}
+\label{tab:related}
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.16}
+\begin{tabularx}{\linewidth}{@{}p{23mm}YY@{}}
+\toprule
+\textbf{Related work} & \textbf{Main focus} & \textbf{Focus of this submission}\\
+\midrule
+ReAct~\cite{arxiv221003629}
+& Interleaves reasoning traces and actions that obtain external observations.
+& Makes the response to a tool return an explicit, trainable choice among adopting, overriding, and re-querying.\\
+\addlinespace[4pt]
+Toolformer~\cite{arxiv230204761}
+& Learns API choice, timing, arguments, and use of results through self-supervised language modeling.
+& Uses payload validity and paired unaided outcomes to train response decisions through reinforcement learning.\\
+\addlinespace[4pt]
+Search-R1~\cite{jin2025searchr1}
+& Trains search-augmented reasoning using outcome rewards and retrieved-token masking.
+& Combines state-conditioned answer rewards with an additional advantage at response decision-token positions.\\
+\addlinespace[4pt]
+ReTool~\cite{arxiv250411536}
+& Learns strategic code execution interleaved with language reasoning through outcome feedback.
+& Examines post-return arbitration under controlled payload corruption in both retrieval and execution.\\
+\addlinespace[4pt]
+VinePPO~\cite{arxiv241001679}
+& Refines intermediate credit using Monte Carlo value estimates from continuation rollouts.
+& Uses a paired rollout with tools withheld and recorded payload states without per-call continuation sampling.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\renewcommand{\refname}{References cited in this letter}
+\begin{thebibliography}{5}
+\setlength{\itemsep}{4pt}
+\setlength{\parskip}{0pt}
+\raggedright
+\bibitem{arxiv221003629} S. Yao et al.
+\textit{ReAct: Synergizing Reasoning and Acting in Language Models}.
+ICLR, 2023. \href{https://arxiv.org/abs/2210.03629}{arXiv:2210.03629}.
+\bibitem{arxiv230204761} T. Schick et al.
+\textit{Toolformer: Language Models Can Teach Themselves to Use Tools}.
+NeurIPS, 2023. \href{https://arxiv.org/abs/2302.04761}{arXiv:2302.04761}.
+\bibitem{jin2025searchr1} B. Jin et al.
+\textit{Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning}.
+2025. \href{https://arxiv.org/abs/2503.09516}{arXiv:2503.09516}.
+\bibitem{arxiv250411536} J. Feng et al.
+\textit{ReTool: Reinforcement Learning for Strategic Tool Use in LLMs}.
+2025. \href{https://arxiv.org/abs/2504.11536}{arXiv:2504.11536}.
+\bibitem{arxiv241001679} A. Kazemnejad et al.
+\textit{VinePPO: Refining Credit Assignment in RL Training of LLMs}.
+ICML, 2025. \href{https://arxiv.org/abs/2410.01679}{arXiv:2410.01679}.
+\end{thebibliography}
+\endgroup
+
+\end{document}

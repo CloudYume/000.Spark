@@ -1,0 +1,66 @@
+[
+  {
+    "skill": "research-question-discovery",
+    "output": "C:\\Users\\CloudYume\\.codex\\skill-packages\\research-skills-20261101\\validation\\methods\\research-question-discovery.md",
+    "input_skill": "C:\\Users\\CloudYume\\.codex\\skills\\research-question-discovery\\SKILL.md",
+    "synthetic_task": "completed concrete artifact; not training or web search",
+    "project_task": "completed read-only concrete artifact with stated source scope",
+    "status": "cross-author application completed; evidence boundaries recorded"
+  },
+  {
+    "skill": "research-novelty-positioning",
+    "output": "C:\\Users\\CloudYume\\.codex\\skill-packages\\research-skills-20261101\\validation\\methods\\research-novelty-positioning.md",
+    "input_skill": "C:\\Users\\CloudYume\\.codex\\skills\\research-novelty-positioning\\SKILL.md",
+    "synthetic_task": "completed concrete artifact; not training or web search",
+    "project_task": "completed read-only concrete artifact with stated source scope",
+    "status": "cross-author application completed; evidence boundaries recorded"
+  },
+  {
+    "skill": "research-hypothesis-formulation",
+    "output": "C:\\Users\\CloudYume\\.codex\\skill-packages\\research-skills-20261101\\validation\\methods\\research-hypothesis-formulation.md",
+    "input_skill": "C:\\Users\\CloudYume\\.codex\\skills\\research-hypothesis-formulation\\SKILL.md",
+    "synthetic_task": "completed concrete artifact; not training or web search",
+    "project_task": "completed read-only concrete artifact with stated source scope",
+    "status": "cross-author application completed; evidence boundaries recorded"
+  },
+  {
+    "skill": "research-method-analysis",
+    "output": "C:\\Users\\CloudYume\\.codex\\skill-packages\\research-skills-20261101\\validation\\methods\\research-method-analysis.md",
+    "input_skill": "C:\\Users\\CloudYume\\.codex\\skills\\research-method-analysis\\SKILL.md",
+    "synthetic_task": "completed concrete artifact; not training or web search",
+    "project_task": "completed read-only concrete artifact with stated source scope",
+    "status": "cross-author application completed; evidence boundaries recorded"
+  },
+  {
+    "skill": "research-method-design",
+    "output": "C:\\Users\\CloudYume\\.codex\\skill-packages\\research-skills-20261101\\validation\\methods\\research-method-design.md",
+    "input_skill": "C:\\Users\\CloudYume\\.codex\\skills\\research-method-design\\SKILL.md",
+    "synthetic_task": "completed concrete artifact; not training or web search",
+    "project_task": "completed read-only concrete artifact with stated source scope",
+    "status": "cross-author application completed; evidence boundaries recorded"
+  },
+  {
+    "skill": "research-math-audit",
+    "output": "C:\\Users\\CloudYume\\.codex\\skill-packages\\research-skills-20261101\\validation\\methods\\research-math-audit.md",
+    "input_skill": "C:\\Users\\CloudYume\\.codex\\skills\\research-math-audit\\SKILL.md",
+    "synthetic_task": "completed concrete artifact; not training or web search",
+    "project_task": "completed read-only concrete artifact with stated source scope",
+    "status": "cross-author application completed; evidence boundaries recorded"
+  },
+  {
+    "skill": "research-training-inference-design",
+    "output": "C:\\Users\\CloudYume\\.codex\\skill-packages\\research-skills-20261101\\validation\\methods\\research-training-inference-design.md",
+    "input_skill": "C:\\Users\\CloudYume\\.codex\\skills\\research-training-inference-design\\SKILL.md",
+    "synthetic_task": "completed concrete artifact; not training or web search",
+    "project_task": "completed read-only concrete artifact with stated source scope",
+    "status": "cross-author application completed; evidence boundaries recorded"
+  },
+  {
+    "skill": "research-method-writing",
+    "output": "C:\\Users\\CloudYume\\.codex\\skill-packages\\research-skills-20261101\\validation\\methods\\research-method-writing.md",
+    "input_skill": "C:\\Users\\CloudYume\\.codex\\skills\\research-method-writing\\SKILL.md",
+    "synthetic_task": "completed concrete artifact; not training or web search",
+    "project_task": "completed read-only concrete artifact with stated source scope",
+    "status": "cross-author application completed; evidence boundaries recorded"
+  }
+]

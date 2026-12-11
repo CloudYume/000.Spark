@@ -1,0 +1,82 @@
+[
+  {
+    "skill": "research-question-discovery",
+    "official_validate": [
+      true,
+      "Skill is valid!"
+    ],
+    "reference_exists": true,
+    "relative_links_valid": true,
+    "no_malformed_line_endings": true
+  },
+  {
+    "skill": "research-novelty-positioning",
+    "official_validate": [
+      true,
+      "Skill is valid!"
+    ],
+    "reference_exists": true,
+    "relative_links_valid": true,
+    "no_malformed_line_endings": true
+  },
+  {
+    "skill": "research-hypothesis-formulation",
+    "official_validate": [
+      true,
+      "Skill is valid!"
+    ],
+    "reference_exists": true,
+    "relative_links_valid": true,
+    "no_malformed_line_endings": true
+  },
+  {
+    "skill": "research-math-audit",
+    "official_validate": [
+      true,
+      "Skill is valid!"
+    ],
+    "reference_exists": true,
+    "relative_links_valid": true,
+    "no_malformed_line_endings": true
+  },
+  {
+    "skill": "research-measurement-design",
+    "official_validate": [
+      true,
+      "Skill is valid!"
+    ],
+    "reference_exists": true,
+    "relative_links_valid": true,
+    "no_malformed_line_endings": true
+  },
+  {
+    "skill": "research-experiment-design",
+    "official_validate": [
+      true,
+      "Skill is valid!"
+    ],
+    "reference_exists": true,
+    "relative_links_valid": true,
+    "no_malformed_line_endings": true
+  },
+  {
+    "skill": "research-literature-mapping",
+    "official_validate": [
+      true,
+      "Skill is valid!"
+    ],
+    "reference_exists": true,
+    "relative_links_valid": true,
+    "no_malformed_line_endings": true
+  },
+  {
+    "skill": "research-paper-reading",
+    "official_validate": [
+      true,
+      "Skill is valid!"
+    ],
+    "reference_exists": true,
+    "relative_links_valid": true,
+    "no_malformed_line_endings": true
+  }
+]

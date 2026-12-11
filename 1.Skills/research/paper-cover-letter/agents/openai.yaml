@@ -1,0 +1,4 @@
+interface:
+  display_name: "期刊投稿信写作"
+  short_description: "按目标期刊与真实研究材料写正式投稿信，交代贡献、适配和必要声明并保护修改范围"
+  default_prompt: "使用 $paper-cover-letter，根据当前材料完成期刊投稿信写作，交付可审阅的实际结果。"

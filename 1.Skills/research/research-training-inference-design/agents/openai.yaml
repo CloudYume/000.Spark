@@ -1,0 +1,6 @@
+interface:
+  display_name: "训练与推理闭环"
+  short_description: "明确各阶段信息、标签、决策与梯度，形成训练推理一致的运行闭环"
+  default_prompt: "使用 $research-training-inference-design，核对训练标签、推理可用信息和参数更新，给出闭环流程与缺口处理方案。"
+policy:
+  allow_implicit_invocation: true

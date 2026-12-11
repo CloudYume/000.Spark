@@ -1,0 +1,4 @@
+interface:
+  display_name: "标题摘要与关键词"
+  short_description: "从完整研究证据提炼标题摘要与关键词，校准方法、指标和可用性声明"
+  default_prompt: "使用 $paper-abstract，根据当前稿件和结果撰写标题、摘要与关键词，核对每项主张及数值的依据。"

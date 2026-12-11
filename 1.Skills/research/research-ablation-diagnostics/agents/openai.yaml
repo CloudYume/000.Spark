@@ -1,0 +1,4 @@
+interface:
+  display_name: "消融与机制诊断"
+  short_description: "用消融、正负控制和交互实验区分机制、额外信息与额外计算的贡献"
+  default_prompt: "使用 $research-ablation-diagnostics 为我的机制主张设计能排除替代解释的消融与诊断。"

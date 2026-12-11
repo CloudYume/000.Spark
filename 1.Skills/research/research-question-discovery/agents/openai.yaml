@@ -1,0 +1,6 @@
+interface:
+  display_name: "研究问题发现"
+  short_description: "从领域困难与资源筛选研究问题，形成有优先级和停止条件的验证路径"
+  default_prompt: "使用 $research-question-discovery，从现有材料提出并筛选值得投入的研究问题，交付候选比较和最小验证方案。"
+policy:
+  allow_implicit_invocation: true

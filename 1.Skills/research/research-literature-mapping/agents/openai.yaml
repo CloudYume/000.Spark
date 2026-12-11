@@ -1,0 +1,4 @@
+interface:
+  display_name: "文献地图与渐进阅读"
+  short_description: "先建立方向与技术关系图，再筛选核心文献并安排可消化的渐进阅读路线"
+  default_prompt: "使用 $research-literature-mapping，围绕给定研究方向建立覆盖完整的技术地图、可追溯文献与分阶段阅读路线。"

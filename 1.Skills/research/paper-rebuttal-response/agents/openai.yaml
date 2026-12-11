@@ -1,0 +1,4 @@
+interface:
+  display_name: "外审返修与逐条回复写作"
+  short_description: "组织外审返修逐条回复信、修订定位、礼貌反驳与高亮差异稿，确保返修口径闭环"
+  default_prompt: "使用 $paper-rebuttal-response，根据外审意见与修订稿完成返修台账、逐条回复信与差异定位核验。"

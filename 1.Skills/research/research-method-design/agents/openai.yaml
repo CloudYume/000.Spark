@@ -1,0 +1,6 @@
+interface:
+  display_name: "方法机制设计"
+  short_description: "把研究问题转成模块、信息流、目标函数与可执行算法并比较替代方案"
+  default_prompt: "使用 $research-method-design，从研究问题设计可实现的方法，给出信息流、目标函数、算法、替代方案与验证路径。"
+policy:
+  allow_implicit_invocation: true

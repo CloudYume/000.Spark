@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文讨论与机制解释"
+  short_description: "把已有发现写成机制解释、实际权衡与适用条件明确的论文讨论正文"
+  default_prompt: "使用 $paper-discussion，基于实际结果写出Discussion成稿，区分观察、机制解释和仍待验证的问题。"

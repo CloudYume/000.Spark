@@ -1,0 +1,4 @@
+interface:
+  display_name: "泛化与鲁棒性评估"
+  short_description: "明确迁移轴、适配边界和扰动强度，评估任务收益、行为变化及失效范围"
+  default_prompt: "使用 $research-generalization-robustness 为我的方法设计迁移矩阵和鲁棒性评估，并解释现有迁移结果。"

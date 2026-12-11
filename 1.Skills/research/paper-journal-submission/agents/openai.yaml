@@ -1,0 +1,4 @@
+interface:
+  display_name: "期刊投稿打包与系统实操"
+  short_description: "覆盖期刊转投适配、四层双盲审计、平铺源码打包与投稿系统问卷避坑"
+  default_prompt: "使用 $paper-journal-submission，按目标期刊实时要求完成稿件适配、四层双盲审计、平铺打包与投稿表单核查。"
